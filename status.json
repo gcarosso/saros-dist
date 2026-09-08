@@ -1,0 +1,79 @@
+{
+ "built": "2026-12-04T15:37:31.741303Z",
+ "loaders": {
+  "trials": {
+   "pulled": "2026-12-04T15:30:18.194017Z",
+   "rows": 10926,
+   "source": "ClinicalTrials.gov API v2"
+  },
+  "fda": {
+   "pulled": "2026-12-04T15:30:26.457666Z",
+   "rows": 9227,
+   "source": "openFDA Drugs@FDA"
+  },
+  "sec": {
+   "pulled": "2026-11-30T14:00:54Z",
+   "rows": 509,
+   "source": "SEC company tickers + XBRL frames"
+  },
+  "facts": {
+   "pulled": "2026-11-30T14:11:21Z",
+   "rows": 433,
+   "source": "SEC XBRL companyfacts per matched issuer"
+  },
+  "reg": {
+   "pulled": "2026-12-04T15:31:23Z",
+   "rows": 102,
+   "source": "SEC EDGAR full-text search (PDUFA / AdCom / resubmission)"
+  },
+  "f13": {
+   "pulled": "2026-11-30T14:03:25Z",
+   "rows": 30,
+   "source": "SEC 13F-HR information tables"
+  },
+  "ins": {
+   "pulled": "2026-11-30T14:03:45Z",
+   "rows": 243,
+   "source": "SEC insider-transactions data sets"
+  },
+  "short": {
+   "pulled": "2026-11-30T14:03:45Z",
+   "rows": 470,
+   "source": "FINRA consolidated short interest"
+  },
+  "formd": {
+   "pulled": "2026-11-30T14:05:16Z",
+   "rows": 390,
+   "source": "SEC Form D data sets"
+  },
+  "nih": {
+   "pulled": "2026-11-30T14:05:39Z",
+   "rows": 393,
+   "source": "NIH RePORTER"
+  },
+  "px": {
+   "pulled": "2026-12-04T15:35:05Z",
+   "rows": 434,
+   "source": "last close, Yahoo chart / Nasdaq quote (unofficial)"
+  },
+  "subs": {
+   "pulled": "2026-12-04T15:31:23Z",
+   "rows": 435,
+   "source": "SEC EDGAR submissions per matched issuer"
+  },
+  "hist": {
+   "pulled": "2026-12-04T15:36:19Z",
+   "rows": 0,
+   "source": "ClinicalTrials.gov version history, changed trials only"
+  },
+  "guid": {
+   "pulled": "2026-11-30T14:24:52Z",
+   "rows": 529,
+   "source": "SEC EDGAR full-text search, company-guided milestones (8-K / 6-K)"
+  }
+ },
+ "kpi": {
+  "p3_180": 496,
+  "sec_issuers": 435
+ }
+}

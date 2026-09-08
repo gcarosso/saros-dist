@@ -1,0 +1,4093 @@
+{
+ "generated": "2026-12-11T15:37:05.104629Z",
+ "since": "2026-12-06",
+ "n": 281,
+ "items": [
+  {
+   "id": "NCT07683793",
+   "kind": "status",
+   "title": "A Study to Compare How CHF10196 (Florensocatib) is Absorbed Into the Blood When Given Alone and With a Drug That Reduces Stomach Acid in Healthy Male Participan",
+   "sponsor": "Chiesi Farmaceutici S.p.A.",
+   "phase": "P1",
+   "pcd": "2026-12-23",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07683793",
+   "registry": "https://clinicaltrials.gov/study/NCT07683793"
+  },
+  {
+   "id": "NCT07988734",
+   "kind": "new",
+   "title": "A Study of FTN-198 in Adults With Graves' Disease",
+   "sponsor": "Fulton Therapeutics, Inc.",
+   "phase": "P1",
+   "pcd": "2028-06",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07988734",
+   "registry": "https://clinicaltrials.gov/study/NCT07988734"
+  },
+  {
+   "id": "NCT05464030",
+   "kind": "slipped",
+   "title": "Anti-CEACAM5 ADC M9140 in Advanced Solid Tumors (PROCEADE-CRC-01)",
+   "sponsor": "EMD Serono Research & Development Institute, Inc.",
+   "phase": "P1",
+   "pcd": "2027-02-25",
+   "what": [
+    "primary completion: 2026-10-23 \u2192 2027-02-25"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT05464030",
+   "registry": "https://clinicaltrials.gov/study/NCT05464030"
+  },
+  {
+   "id": "NCT04939610",
+   "kind": "status",
+   "title": "A Study of 177Lu-FAP-2286 in Advanced Solid Tumors",
+   "sponsor": "Novartis Pharmaceuticals",
+   "phase": "P1/P2",
+   "pcd": "2027-12-31",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 222 \u2192 170"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT04939610",
+   "registry": "https://clinicaltrials.gov/study/NCT04939610"
+  },
+  {
+   "id": "NCT06666855",
+   "kind": "firmed",
+   "title": "A Phase III Study in Subjects With Primary Open Angle Glaucoma or Ocular Hypertension in China",
+   "sponsor": "Santen Pharmaceutical Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2026-08-20",
+   "what": [
+    "primary completion: 2026-08-31 \u2192 2026-08-20",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06666855",
+   "registry": "https://clinicaltrials.gov/study/NCT06666855"
+  },
+  {
+   "id": "NCT06893016",
+   "kind": "firmed",
+   "title": "Evaluation of RAY1225 in Adult Participants Who Have Obesity or Are Overweight",
+   "sponsor": "Guangdong Raynovent Biotech Co., Ltd",
+   "phase": "P3",
+   "pcd": "2026-08-15",
+   "what": [
+    "primary completion: 2026-06-15 \u2192 2026-08-15",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED",
+    "enrollment: 640 \u2192 641"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06893016",
+   "registry": "https://clinicaltrials.gov/study/NCT06893016"
+  },
+  {
+   "id": "NCT07366034",
+   "kind": "slipped",
+   "title": "A Study to Find Out How Nerandomilast is Tolerated, Handled by the Body, and if it Helps Children and Adolescents With Interstitial Lung Disease (FIBRONEER-chIL",
+   "sponsor": "Boehringer Ingelheim",
+   "phase": "P3",
+   "pcd": "2028-03-30",
+   "what": [
+    "primary completion: 2027-10-25 \u2192 2028-03-30"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07366034",
+   "registry": "https://clinicaltrials.gov/study/NCT07366034"
+  },
+  {
+   "id": "NCT07088926",
+   "kind": "status",
+   "title": "A Study to Evaluate the Efficacy, Safety, and PK of AZD0292 Administered IV in Participants 12 Years of Age and Older With Bronchiectasis and Chronic Pseudomona",
+   "sponsor": "AstraZeneca",
+   "phase": "P2",
+   "pcd": "2027-07-05",
+   "what": [
+    "primary completion: 2027-12-09 \u2192 2027-07-05",
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 435 \u2192 452"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07088926",
+   "registry": "https://clinicaltrials.gov/study/NCT07088926"
+  },
+  {
+   "id": "NCT04756726",
+   "kind": "slipped",
+   "title": "Study to Assess the Safety and Tolerability of CFT7455 in Relapsed/Refractory Non-Hodgkin's Lymphoma or Multiple Myeloma",
+   "sponsor": "C4 Therapeutics, Inc.",
+   "phase": "P1",
+   "pcd": "2027-01-31",
+   "what": [
+    "primary completion: 2026-09-30 \u2192 2027-01-31"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT04756726",
+   "registry": "https://clinicaltrials.gov/study/NCT04756726"
+  },
+  {
+   "id": "NCT06966453",
+   "kind": "changed",
+   "title": "A Study of Disitamab Vedotin in Adults With HER2 Expressing Advanced Breast Cancer",
+   "sponsor": "Pfizer",
+   "phase": "P1/P2",
+   "pcd": "2027-10-25",
+   "what": [
+    "enrollment: 74 \u2192 106"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06966453",
+   "registry": "https://clinicaltrials.gov/study/NCT06966453"
+  },
+  {
+   "id": "NCT07202884",
+   "kind": "status",
+   "title": "A Study of Orforglipron in Female Participants With Stress Urinary Incontinence Who Have Obesity or Overweight",
+   "sponsor": "Eli Lilly and Company",
+   "phase": "P3",
+   "pcd": "2028-03",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07202884",
+   "registry": "https://clinicaltrials.gov/study/NCT07202884"
+  },
+  {
+   "id": "NCT05851443",
+   "kind": "firmed",
+   "title": "A Study to Evaluate the Efficacy and Safety Study of Povorcitinib in Participants With Inadequately Controlled Moderate to Severe Asthma",
+   "sponsor": "Incyte Corporation",
+   "phase": "P2",
+   "pcd": "2026-11-18",
+   "what": [
+    "primary completion: 2026-11-20 \u2192 2026-11-18",
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT05851443",
+   "registry": "https://clinicaltrials.gov/study/NCT05851443"
+  },
+  {
+   "id": "NCT07546760",
+   "kind": "slipped",
+   "title": "A Phase I Study to Investigate the Effect of Hepatic Impairment of AZD9550 and AZD6234",
+   "sponsor": "AstraZeneca",
+   "phase": "P1",
+   "pcd": "2027-05-28",
+   "what": [
+    "primary completion: 2027-02-04 \u2192 2027-05-28",
+    "enrollment: 28 \u2192 32"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07546760",
+   "registry": "https://clinicaltrials.gov/study/NCT07546760"
+  },
+  {
+   "id": "NCT06850805",
+   "kind": "status",
+   "title": "Efficacy and Safety of 186 mcg of OPN-375 Nasal Spray Twice a Day (BID) in Adolescents With Chronic Rhinosinusitis Without Nasal Polyps",
+   "sponsor": "Optinose US Inc.",
+   "phase": "P3",
+   "pcd": "2026-12-11",
+   "what": [
+    "primary completion: 2028-03-31 \u2192 2026-12-11",
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 84 \u2192 48"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06850805",
+   "registry": "https://clinicaltrials.gov/study/NCT06850805"
+  },
+  {
+   "id": "NCT06818643",
+   "kind": "status",
+   "title": "A Study to Evaluate the Safety and Efficacy of MK-3120 in Participants With Advanced Solid Tumors (MK-3120-002)",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "phase": "P1/P2",
+   "pcd": "2028-02-08",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06818643",
+   "registry": "https://clinicaltrials.gov/study/NCT06818643"
+  },
+  {
+   "id": "NCT07832747",
+   "kind": "status",
+   "title": "A Study of DCC-3014 to Evaluate the Efficacy, Safety, and Pharmacokinetics in Subjects With TGCT",
+   "sponsor": "Ono Pharmaceutical Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2028-08-31",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07832747",
+   "registry": "https://clinicaltrials.gov/study/NCT07832747"
+  },
+  {
+   "id": "NCT07988786",
+   "kind": "new",
+   "title": "Research Study to Compare Blood Levels of Cagrilintide After Multiple Doses of Different Versions of Cagrilintide in Adults With Overweight or Obesity",
+   "sponsor": "Novo Nordisk A/S",
+   "phase": "P1",
+   "pcd": "2027-06-14",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07988786",
+   "registry": "https://clinicaltrials.gov/study/NCT07988786"
+  },
+  {
+   "id": "NCT07987681",
+   "kind": "new",
+   "title": "A Phase 1, Multi-part Study to Evaluate the Drug-levels, Safety, Tolerability, and Drug Effects of BMS-986458 in Healthy Participants",
+   "sponsor": "Bristol-Myers Squibb",
+   "phase": "P1",
+   "pcd": "2027-06-14",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07987681",
+   "registry": "https://clinicaltrials.gov/study/NCT07987681"
+  },
+  {
+   "id": "NCT07989813",
+   "kind": "new",
+   "title": "SAN2465 First-in-Human in Healthy Participants",
+   "sponsor": "Saniona",
+   "phase": "P1",
+   "pcd": "2027-06",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07989813",
+   "registry": "https://clinicaltrials.gov/study/NCT07989813"
+  },
+  {
+   "id": "NCT04639050",
+   "kind": "changed",
+   "title": "Brainshuttle AD: A Multiple Ascending Dose Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7126209 Following Intraven",
+   "sponsor": "Hoffmann-La Roche",
+   "phase": "P1/P2",
+   "pcd": "2027-07-31",
+   "what": [
+    "enrollment: 241 \u2192 242"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT04639050",
+   "registry": "https://clinicaltrials.gov/study/NCT04639050"
+  },
+  {
+   "id": "NCT07987980",
+   "kind": "new",
+   "title": "A Study to Evaluate Efficacy and Safety of Usmarapride in Patients With Cognitive Dysfunction Associated With Major Depressive Disorder.",
+   "sponsor": "Suven Life Sciences Limited",
+   "phase": "P2",
+   "pcd": "2028-01",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07987980",
+   "registry": "https://clinicaltrials.gov/study/NCT07987980"
+  },
+  {
+   "id": "NCT07710729",
+   "kind": "status",
+   "title": "A Research Study Looking Into How UBT251 Works With Birth Control Tablets and Emptying of the Stomach in Women With Excess Body Weight Not Able to Become Pregna",
+   "sponsor": "Novo Nordisk A/S",
+   "phase": "P1",
+   "pcd": "2027-04-27",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 40 \u2192 30"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07710729",
+   "registry": "https://clinicaltrials.gov/study/NCT07710729"
+  },
+  {
+   "id": "NCT06500702",
+   "kind": "slipped",
+   "title": "A Study to Evaluate the Efficacy and Safety of Frexalimab, Brivekimig, or Rilzabrutinib in Participants Aged 16 to 75 Years With Primary Focal Segmental Glomeru",
+   "sponsor": "Sanofi",
+   "phase": "P2",
+   "pcd": "2027-06-22",
+   "what": [
+    "primary completion: 2026-12-23 \u2192 2027-06-22"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06500702",
+   "registry": "https://clinicaltrials.gov/study/NCT06500702"
+  },
+  {
+   "id": "NCT07548632",
+   "kind": "status",
+   "title": "A Clinical Study Evaluating Licaminlimab for Dry Eye Disease",
+   "sponsor": "Oculis",
+   "phase": "P2/P3",
+   "pcd": "2026-10-27",
+   "what": [
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07548632",
+   "registry": "https://clinicaltrials.gov/study/NCT07548632"
+  },
+  {
+   "id": "NCT07815561",
+   "kind": "firmed",
+   "title": "Phase 1 Study Involving SAB01 and Healthy Participants",
+   "sponsor": "Santa Ana Bio",
+   "phase": "P1",
+   "pcd": "2026-11-19",
+   "what": [
+    "primary completion: 2027-04 \u2192 2026-11-19",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 TERMINATED",
+    "enrollment: 88 \u2192 16",
+    "why stopped:  \u2192 Non-serious, reversible skin reactions attributable to the study drug; sponsor decision to discontinue clinical development"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07815561",
+   "registry": "https://clinicaltrials.gov/study/NCT07815561"
+  },
+  {
+   "id": "NCT07989501",
+   "kind": "new",
+   "title": "Efficacy, Safety, and Pharmacokinetics of Oral TRD205 Tablets for Postoperative Analgesia After Abdominal or Thoracic Surgery",
+   "sponsor": "Beijing Tide Pharmaceutical Co., Ltd",
+   "phase": "P1/P2",
+   "pcd": "2027-11-12",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07989501",
+   "registry": "https://clinicaltrials.gov/study/NCT07989501"
+  },
+  {
+   "id": "NCT07948408",
+   "kind": "status",
+   "title": "A Phase III Study of WSD0922-FU Versus Chemotherapy In Patients With C797S+ Advanced Non-small Cell Lung Cancer",
+   "sponsor": "Wayshine Biopharm, Inc.",
+   "phase": "P3",
+   "pcd": "2028-05-01",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07948408",
+   "registry": "https://clinicaltrials.gov/study/NCT07948408"
+  },
+  {
+   "id": "NCT07213583",
+   "kind": "firmed",
+   "title": "Study of Re-Treatment With ALXN2220 in Patients With ATTR-CM",
+   "sponsor": "Neurimmune AG",
+   "phase": "P2",
+   "pcd": "2026-11-09",
+   "what": [
+    "primary completion: 2026-10-31 \u2192 2026-11-09",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED",
+    "enrollment: 35 \u2192 26"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07213583",
+   "registry": "https://clinicaltrials.gov/study/NCT07213583"
+  },
+  {
+   "id": "NCT07595549",
+   "kind": "status",
+   "title": "A Study to Learn About the Study Medicine Called Berobenatide (PF-08653944) in People With Overweight or Obesity",
+   "sponsor": "Pfizer",
+   "phase": "P3",
+   "pcd": "2028-05-04",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 954 \u2192 991"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07595549",
+   "registry": "https://clinicaltrials.gov/study/NCT07595549"
+  },
+  {
+   "id": "NCT06047444",
+   "kind": "status",
+   "title": "A Study to Evaluate the Effectiveness and Safety of Dysport\u00ae for the Prevention of Chronic Migraine in Adults",
+   "sponsor": "Ipsen",
+   "phase": "P3",
+   "pcd": "2026-05-28",
+   "what": [
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06047444",
+   "registry": "https://clinicaltrials.gov/study/NCT06047444"
+  },
+  {
+   "id": "NCT07017179",
+   "kind": "firmed",
+   "title": "This is a Multi-centre, Multi-drug, Platform Study in Chinese Participants Living With Obesity / Overweight",
+   "sponsor": "AstraZeneca",
+   "phase": "P2",
+   "pcd": "2026-10-22",
+   "what": [
+    "primary completion: 2026-10-23 \u2192 2026-10-22",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07017179",
+   "registry": "https://clinicaltrials.gov/study/NCT07017179"
+  },
+  {
+   "id": "NCT07989059",
+   "kind": "new",
+   "title": "A Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of INCA039234 Following Subcutaneous Administration in Healthy Adult Participants",
+   "sponsor": "Incyte Corporation",
+   "phase": "P1",
+   "pcd": "2027-10-18",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07989059",
+   "registry": "https://clinicaltrials.gov/study/NCT07989059"
+  },
+  {
+   "id": "NCT07990203",
+   "kind": "new",
+   "title": "A Clinical Trial to Look at How KT-621 is Absorbed, Processed, and Eliminated From The Body in Healthy Male Participants",
+   "sponsor": "Kymera Therapeutics, Inc.",
+   "phase": "P1",
+   "pcd": "2027-01",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07990203",
+   "registry": "https://clinicaltrials.gov/study/NCT07990203"
+  },
+  {
+   "id": "NCT06479135",
+   "kind": "firmed",
+   "title": "A Phase 3 Study in Myelofibrosis of Navtemadlin vs Placebo as Add-on Therapy to Ruxolitinib in Suboptimal Responders ( POIESIS )",
+   "sponsor": "Kartos Therapeutics, Inc., an Ipsen company",
+   "phase": "P3",
+   "pcd": "2027-09-10",
+   "what": [
+    "primary completion: 2026-12-31 \u2192 2027-09-10",
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 600 \u2192 748",
+    "primary outcome text: To compare spleen volume reduction (SVR35) between Arm 1 and Arm 2 \u2192 Spleen volume response (SVR25 + SVR35)"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06479135",
+   "registry": "https://clinicaltrials.gov/study/NCT06479135"
+  },
+  {
+   "id": "NCT07617012",
+   "kind": "slipped",
+   "title": "The Safety, Tolerability, and Efficacy of Dopaminergic Neural Progenitor Cells (XS411CN Cell Injection) for the Treatment of Multiple System Atrophy Parkinsonia",
+   "sponsor": "XellSmart Therapeutics (Shanghai) Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2027-06-30",
+   "what": [
+    "primary completion: 2026-08-30 \u2192 2027-06-30",
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING",
+    "enrollment: 3 \u2192 6"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07617012",
+   "registry": "https://clinicaltrials.gov/study/NCT07617012"
+  },
+  {
+   "id": "NCT06646055",
+   "kind": "firmed",
+   "title": "AK112 and Cadonilimab Combined With Chemotherapy for 1L Treatment of Metastatic Pancreatic Cancer",
+   "sponsor": "Akeso",
+   "phase": "P1/P2",
+   "pcd": "2026-07-30",
+   "what": [
+    "primary completion: 2026-12-30 \u2192 2026-07-30",
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06646055",
+   "registry": "https://clinicaltrials.gov/study/NCT06646055"
+  },
+  {
+   "id": "NCT07988474",
+   "kind": "new",
+   "title": "A Pilot PK Comparison of Test Product Octreotide Acetate Tablets (Strength: 7 mg) and Reference Product Octreotide Acetate Delayed-Release Capsules (MYCAPSSA\u00ae, ",
+   "sponsor": "Triastek (Shanghai) Limited",
+   "phase": "P1",
+   "pcd": "2027-01",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07988474",
+   "registry": "https://clinicaltrials.gov/study/NCT07988474"
+  },
+  {
+   "id": "NCT07987694",
+   "kind": "new",
+   "title": "A Phase 2 Evaluation of CST-210 in Amyotrophic Lateral Sclerosis",
+   "sponsor": "CuraSen Therapeutics, Inc.",
+   "phase": "P2",
+   "pcd": "2028-06",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07987694",
+   "registry": "https://clinicaltrials.gov/study/NCT07987694"
+  },
+  {
+   "id": "NCT07984119",
+   "kind": "new",
+   "title": "An Open-Label Study to Evaluate the Safety and Effect of RLS-1496 Topical Cream for Male Androgenetic Alopecia",
+   "sponsor": "Rubedo Life Sciences, Inc.",
+   "phase": "P2",
+   "pcd": "2027-04-30",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07984119",
+   "registry": "https://clinicaltrials.gov/study/NCT07984119"
+  },
+  {
+   "id": "NCT05489211",
+   "kind": "slipped",
+   "title": "Study of Dato-DXd as Monotherapy and in Combination With Anti-cancer Agents in Patients With Advanced Solid Tumours (TROPION-PanTumor03)",
+   "sponsor": "AstraZeneca",
+   "phase": "P2",
+   "pcd": "2027-12-31",
+   "what": [
+    "primary completion: 2027-10-01 \u2192 2027-12-31"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT05489211",
+   "registry": "https://clinicaltrials.gov/study/NCT05489211"
+  },
+  {
+   "id": "NCT07989228",
+   "kind": "new",
+   "title": "RB-ADSC in Amyotrophic Lateral Sclerosis",
+   "sponsor": "Regeneration Biomedical, Inc.",
+   "phase": "P2",
+   "pcd": "2028-12-31",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07989228",
+   "registry": "https://clinicaltrials.gov/study/NCT07989228"
+  },
+  {
+   "id": "NCT07593092",
+   "kind": "changed",
+   "title": "Phase 1, Safety and Tolerability Study of XmAb541 and XmAb808 in Advanced Solid Tumors",
+   "sponsor": "Xencor, Inc.",
+   "phase": "P1",
+   "pcd": "2028-12",
+   "what": [
+    "enrollment: 90 \u2192 170"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07593092",
+   "registry": "https://clinicaltrials.gov/study/NCT07593092"
+  },
+  {
+   "id": "NCT05838066",
+   "kind": "new",
+   "title": "Efficacy and Safety of KN026 in Combination With HB1801 in the First-line Treatment of Subjects With HER2-positive Recurrent or Metastatic Breast Cancer.",
+   "sponsor": "Shanghai JMT-Bio Inc.",
+   "phase": "P3",
+   "pcd": "2027-12-31",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT05838066",
+   "registry": "https://clinicaltrials.gov/study/NCT05838066"
+  },
+  {
+   "id": "NCT06422923",
+   "kind": "slipped",
+   "title": "A Study of Inhibitory Interneurons (NRTX 1001) for the Treatment of Drug-resistant Bilateral Temporal Lobe Focal Seizure",
+   "sponsor": "Neurona Therapeutics",
+   "phase": "P1/P2",
+   "pcd": "2027-09-23",
+   "what": [
+    "primary completion: 2027-06-15 \u2192 2027-09-23",
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "primary outcome text: Incidence of Serious Adverse Events at end of month 12 \u2192 Frequency of serious or severe Adverse Events"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06422923",
+   "registry": "https://clinicaltrials.gov/study/NCT06422923"
+  },
+  {
+   "id": "NCT07710768",
+   "kind": "status",
+   "title": "A Research Study on How UBT251 Affects Levels of Midazolam, Caffeine and Warfarin in the Blood of Participants With Excess Body Weight",
+   "sponsor": "Novo Nordisk A/S",
+   "phase": "P1",
+   "pcd": "2027-04-07",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07710768",
+   "registry": "https://clinicaltrials.gov/study/NCT07710768"
+  },
+  {
+   "id": "NCT07988526",
+   "kind": "new",
+   "title": "A Study to Evaluate the Efficacy, Safety, and Tolerability of CBL-514 and Tirzepatide in Combination for Reducing Abdominal Subcutaneous Fat in Overweight or Ob",
+   "sponsor": "Caliway Biopharmaceuticals Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2028-02",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07988526",
+   "registry": "https://clinicaltrials.gov/study/NCT07988526"
+  },
+  {
+   "id": "NCT06047457",
+   "kind": "status",
+   "title": "A Study to Evaluate the Effectiveness and Safety of Dysport\u00ae for the Prevention of Episodic Migraine in Adults",
+   "sponsor": "Ipsen",
+   "phase": "P3",
+   "pcd": "2026-06-01",
+   "what": [
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06047457",
+   "registry": "https://clinicaltrials.gov/study/NCT06047457"
+  },
+  {
+   "id": "NCT05789056",
+   "kind": "slipped",
+   "title": "Open Label, Safety and Efficacy Study of QRX003 Lotion in Subjects With Netherton Syndrome",
+   "sponsor": "Quoin Pharmaceuticals",
+   "phase": "P2/P3",
+   "pcd": "2027-06-30",
+   "what": [
+    "primary completion: 2026-12-30 \u2192 2027-06-30"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT05789056",
+   "registry": "https://clinicaltrials.gov/study/NCT05789056"
+  },
+  {
+   "id": "NCT07462819",
+   "kind": "changed",
+   "title": "A Study to Evaluate the Safety and Tolerability of Intravenous Stemis\u2122 in Elderly Subjects With Mild to Moderate Frailty Syndrome",
+   "sponsor": "Ji Yan Biomedical Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2028-09",
+   "what": [
+    "enrollment: 12 \u2192 16",
+    "primary outcome text: Determination of the Maximum Feasible Dose (MFD) of Stemis\u2122 based on the occurrence of Dose-Limiting Toxicities (DLTs) \u2192 Determination of the Maximum Tolerated Dose (MTD) of Stemis\u2122 based on the occurrence of Dose-Limiting Toxicities (DLTs)"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07462819",
+   "registry": "https://clinicaltrials.gov/study/NCT07462819"
+  },
+  {
+   "id": "NCT07989514",
+   "kind": "new",
+   "title": "Study Evaluating the Efficacy, Safety, and Pharmacokinetics of A Solution for Postoperative Analgesia After Elective Unilateral Total Hip Arthroplasty Under Gen",
+   "sponsor": "Beijing Tide Pharmaceutical Co., Ltd",
+   "phase": "P3",
+   "pcd": "2026-04-14",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT07989514",
+   "registry": "https://clinicaltrials.gov/study/NCT07989514"
+  },
+  {
+   "id": "NCT06022029",
+   "kind": "slipped",
+   "title": "A Dose Escalation and Dose Expansion Study of Intratumoral ONM-501 Alone and in Combination With Cemiplimab in Patients With Advanced Solid Tumors and Lymphomas",
+   "sponsor": "OncoNano Medicine, Inc.",
+   "phase": "P1",
+   "pcd": "2028-09-30",
+   "what": [
+    "primary completion: 2026-04-30 \u2192 2028-09-30",
+    "enrollment: 168 \u2192 63",
+    "primary outcome text: Dose Escalation and Expansion Phases: Number of Participants Reporting one or More Treatment-emergent Adverse Events (TEAEs) and Based on TEAEs Severity \u2192 Part 1: Maximum Tolerated Dose (MTD) of ONM-501 Alone and With Cemiplimab"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT06022029",
+   "registry": "https://clinicaltrials.gov/study/NCT06022029"
+  },
+  {
+   "id": "NCT04185883",
+   "kind": "slipped",
+   "title": "Sotorasib Activity in Subjects With Advanced Solid Tumors With KRAS p.G12C Mutation (CodeBreak 101)",
+   "sponsor": "Amgen",
+   "phase": "P1",
+   "pcd": "2027-06-30",
+   "what": [
+    "primary completion: 2026-12-17 \u2192 2027-06-30"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT04185883",
+   "registry": "https://clinicaltrials.gov/study/NCT04185883"
+  },
+  {
+   "id": "NCT05022927",
+   "kind": "new",
+   "title": "A Phase I Study of ERY974 in Patients With Hepatocellular Carcinoma",
+   "sponsor": "Chugai Pharmaceutical",
+   "phase": "P1",
+   "pcd": "2026-10-29",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-11",
+   "url": "https://saros.gcarosso.bio/#t=NCT05022927",
+   "registry": "https://clinicaltrials.gov/study/NCT05022927"
+  },
+  {
+   "id": "NCT06921850",
+   "kind": "firmed",
+   "title": "A Study to Assess the Pharmacokinetics and Safety of Bimekizumab in Children and Adolescents With Moderate to Severe Hidradenitis Suppurativa",
+   "sponsor": "UCB Biopharma SRL",
+   "phase": "P3",
+   "pcd": "2026-11-10",
+   "what": [
+    "primary completion: 2026-12-21 \u2192 2026-11-10",
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06921850",
+   "registry": "https://clinicaltrials.gov/study/NCT06921850"
+  },
+  {
+   "id": "NCT07327619",
+   "kind": "changed",
+   "title": "A Study to Evaluate the Efficacy and Safety of Meropenem and Pralurbactam in HABP/VABP",
+   "sponsor": "Qilu Pharmaceutical Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2028-06",
+   "what": [
+    "primary outcome text: Proportion of Participants Who Died Due to Any Cause Description: Due to Day 14\uff0cProportion of Participants Who Died Due to Any Cause in mITT \u2192 Proportion of Participants Who Died Due to Any Cause Description: Due to Day 28\uff0cProportion of Participants Who Died Due to Any Cause in mITT"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07327619",
+   "registry": "https://clinicaltrials.gov/study/NCT07327619"
+  },
+  {
+   "id": "NCT07784894",
+   "kind": "firmed",
+   "title": "A Study to Investigate the Repeat-dose Pharmacokinetics of a Combined Oral Contraceptive When Given Alone and in Combination With Ganfeborole in Female Particip",
+   "sponsor": "GlaxoSmithKline",
+   "phase": "P1",
+   "pcd": "2026-11-24",
+   "what": [
+    "primary completion: 2026-11-17 \u2192 2026-11-24",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07784894",
+   "registry": "https://clinicaltrials.gov/study/NCT07784894"
+  },
+  {
+   "id": "NCT07986173",
+   "kind": "new",
+   "title": "A Study to Evaluate the Efficacy and Safety of Sacituzumab Tirumotecan (SKB264) in Combination With SKB118 in Participants With Urothelial Carcinoma and Prostat",
+   "sponsor": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2028-12-31",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07986173",
+   "registry": "https://clinicaltrials.gov/study/NCT07986173"
+  },
+  {
+   "id": "NCT06738966",
+   "kind": "slipped",
+   "title": "A Study of BL0175 Injection in Postmenopausal Female Adults With HR-positive, Locally Advanced or Metastatic Cancer",
+   "sponsor": "Shanghai Best-Link Bioscience, LLC",
+   "phase": "P1",
+   "pcd": "2027-06-20",
+   "what": [
+    "primary completion: 2026-02-20 \u2192 2027-06-20"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06738966",
+   "registry": "https://clinicaltrials.gov/study/NCT06738966"
+  },
+  {
+   "id": "NCT06425341",
+   "kind": "slipped",
+   "title": "A Multicenter, Randomized, Open, Parallel-designed Study to Evaluate the Efficacy and Safety of HRS-5635 Injection Alone or in Combination With Other Agents in ",
+   "sponsor": "Fujian Shengdi Pharmaceutical Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2026-12",
+   "what": [
+    "primary completion: 2026-08-30 \u2192 2026-12"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06425341",
+   "registry": "https://clinicaltrials.gov/study/NCT06425341"
+  },
+  {
+   "id": "NCT07495930",
+   "kind": "firmed",
+   "title": "Pharmacokinetic Characteristics, Safety, and Immunogenicity of HLX319 Compared With EU-Phesgo\u00ae",
+   "sponsor": "Shanghai Henlius Biotech",
+   "phase": "P1",
+   "pcd": "2026-07-04",
+   "what": [
+    "primary completion: 2026-07-01 \u2192 2026-07-04",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: NOT_YET_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07495930",
+   "registry": "https://clinicaltrials.gov/study/NCT07495930"
+  },
+  {
+   "id": "NCT06881784",
+   "kind": "status",
+   "title": "Study of Daraxonrasib (RMC-6236) in Patients With RAS Mutated NSCLC (RASolve 301)",
+   "sponsor": "Revolution Medicines, Inc.",
+   "phase": "P3",
+   "pcd": "2027-12-01",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 590 \u2192 635"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06881784",
+   "registry": "https://clinicaltrials.gov/study/NCT06881784"
+  },
+  {
+   "id": "NCT04830137",
+   "kind": "slipped",
+   "title": "A Study of NX-2127 in Adults With Relapsed/Refractory B-cell Malignancies",
+   "sponsor": "Nurix Therapeutics, Inc.",
+   "phase": "P1",
+   "pcd": "2028-06",
+   "what": [
+    "primary completion: 2026-05 \u2192 2028-06",
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 248 \u2192 74"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT04830137",
+   "registry": "https://clinicaltrials.gov/study/NCT04830137"
+  },
+  {
+   "id": "NCT06997276",
+   "kind": "firmed",
+   "title": "Effect of Hepatic Impairment on the Pharmacokinetics of Mirdametinib",
+   "sponsor": "SpringWorks Therapeutics, Inc., a healthcare company of Merck KGaA, Darmstadt, Germany",
+   "phase": "P1",
+   "pcd": "2026-10-22",
+   "what": [
+    "primary completion: 2026-11-27 \u2192 2026-10-22",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED",
+    "enrollment: 32 \u2192 28"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06997276",
+   "registry": "https://clinicaltrials.gov/study/NCT06997276"
+  },
+  {
+   "id": "NCT06463340",
+   "kind": "firmed",
+   "title": "Study of SGR-3515 In Participants With Advanced Solid Tumors.",
+   "sponsor": "Schr\u00f6dinger, Inc.",
+   "phase": "P1",
+   "pcd": "2026-10-14",
+   "what": [
+    "primary completion: 2026-10-31 \u2192 2026-10-14",
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06463340",
+   "registry": "https://clinicaltrials.gov/study/NCT06463340"
+  },
+  {
+   "id": "NCT07985211",
+   "kind": "new",
+   "title": "A Phase I Clinical Trial to Evaluate the Effect of Food on the Pharmacokinetics of HS-10582 and the Effect of HS-10582 on the Pharmacokinetics of Atorvastatin C",
+   "sponsor": "Jiangsu Hansoh Pharmaceutical Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2027-03-05",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07985211",
+   "registry": "https://clinicaltrials.gov/study/NCT07985211"
+  },
+  {
+   "id": "NCT06233461",
+   "kind": "status",
+   "title": "A Study on the Safety of TAK-279 and Whether it Can Reduce Inflammation in the Bowel of Participants With Moderately to Severely Active Crohn's Disease",
+   "sponsor": "Takeda",
+   "phase": "P2",
+   "pcd": "2027-02-17",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06233461",
+   "registry": "https://clinicaltrials.gov/study/NCT06233461"
+  },
+  {
+   "id": "NCT07813663",
+   "kind": "slipped",
+   "title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of JZP269 in Healthy Male and Female Participants",
+   "sponsor": "Jazz Pharmaceuticals",
+   "phase": "P1",
+   "pcd": "2027-04-06",
+   "what": [
+    "primary completion: 2027-02-27 \u2192 2027-04-06",
+    "enrollment: 212 \u2192 276"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07813663",
+   "registry": "https://clinicaltrials.gov/study/NCT07813663"
+  },
+  {
+   "id": "NCT07465965",
+   "kind": "firmed",
+   "title": "A Clinical Study of Semaglutide Nasal Spray in Overweight or Obese Adults",
+   "sponsor": "Shanghai World Leader Pharmaceutical Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2026-08-21",
+   "what": [
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED",
+    "enrollment: 60 \u2192 74"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07465965",
+   "registry": "https://clinicaltrials.gov/study/NCT07465965"
+  },
+  {
+   "id": "NCT07213609",
+   "kind": "changed",
+   "title": "A Study to Investigate the Safety and Preliminary Efficacy of GSK5460025 Alone or in Combination With Other Anti-cancer Agents in Participants With Solid Tumors",
+   "sponsor": "GlaxoSmithKline",
+   "phase": "P1/P2",
+   "pcd": "2027-06-30",
+   "what": [
+    "primary completion: 2028-09-28 \u2192 2027-06-30"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07213609",
+   "registry": "https://clinicaltrials.gov/study/NCT07213609"
+  },
+  {
+   "id": "NCT06321302",
+   "kind": "status",
+   "title": "A Study to Test Whether BI 764524 Helps People With an Eye Condition Called Diabetic Retinopathy",
+   "sponsor": "Boehringer Ingelheim",
+   "phase": "P2",
+   "pcd": "2027-03-05",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 175 \u2192 190"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06321302",
+   "registry": "https://clinicaltrials.gov/study/NCT06321302"
+  },
+  {
+   "id": "NCT07584720",
+   "kind": "firmed",
+   "title": "Study of Midomafetamine in Healthy Adults",
+   "sponsor": "Resilient Pharmaceuticals",
+   "phase": "P1",
+   "pcd": "2026-07-23",
+   "what": [
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07584720",
+   "registry": "https://clinicaltrials.gov/study/NCT07584720"
+  },
+  {
+   "id": "NCT06621563",
+   "kind": "slipped",
+   "title": "Phase Ib Trial of HS-20117 in Combination With Other Drugs in Advanced Solid Tumors",
+   "sponsor": "Hansoh BioMedical R&D Company",
+   "phase": "P1",
+   "pcd": "2026-12-31",
+   "what": [
+    "primary completion: 2026-03-30 \u2192 2026-12-31",
+    "enrollment: 780 \u2192 1082",
+    "primary outcome text: Incidence and severity of treatment-emergent adverse events \u2192 Part 1\uff1adose escalation\uff1aIncidence and severity of treatment-emergent adverse events"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06621563",
+   "registry": "https://clinicaltrials.gov/study/NCT06621563"
+  },
+  {
+   "id": "NCT07709897",
+   "kind": "status",
+   "title": "A Clinical Trial of HRS5580 for Injection Combined With Palonosetron Hydrochloride for the Prevention of Postoperative Nausea and Vomiting",
+   "sponsor": "Fujian Shengdi Pharmaceutical Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2026-12",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 260 \u2192 198"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07709897",
+   "registry": "https://clinicaltrials.gov/study/NCT07709897"
+  },
+  {
+   "id": "NCT07871890",
+   "kind": "slipped",
+   "title": "A Study to Investigate Small Mobile Stem Cells (SMS) in Moderate to Severe Chronic Obstructive Pulmonary Disease",
+   "sponsor": "SMSbiotech",
+   "phase": "P1/P2",
+   "pcd": "2028-02",
+   "what": [
+    "primary completion: 2027-10 \u2192 2028-02",
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07871890",
+   "registry": "https://clinicaltrials.gov/study/NCT07871890"
+  },
+  {
+   "id": "NCT07985666",
+   "kind": "new",
+   "title": "Study of OLX10212 in Participants With Geographic Atrophy Secondary to Age-Related Macular Degeneration",
+   "sponsor": "Olix Pharmaceuticals, Inc.",
+   "phase": "P2",
+   "pcd": "2028-04-15",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07985666",
+   "registry": "https://clinicaltrials.gov/study/NCT07985666"
+  },
+  {
+   "id": "NCT05666960",
+   "kind": "slipped",
+   "title": "R-3750 in Patients With Mild to Moderate Ulcerative Colitis",
+   "sponsor": "Rise Therapeutics LLC",
+   "phase": "P1",
+   "pcd": "2027-04-30",
+   "what": [
+    "primary completion: 2026-07 \u2192 2027-04-30"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT05666960",
+   "registry": "https://clinicaltrials.gov/study/NCT05666960"
+  },
+  {
+   "id": "NCT06312176",
+   "kind": "status",
+   "title": "A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice in Partici",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "phase": "P3",
+   "pcd": "2027-07-11",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 1200 \u2192 1320",
+    "primary outcome text: Progression-Free Survival (PFS) ( sacituzumab tirumotecan versus treatment of physician's choice [TPC]; pembrolizumab + sacituzumab tirumotecan versus TPC) \u2192 Progression-Free Survival (PFS) (sacituzumab tirumotecan versus treatment of physician's choice [TPC]) in all Participants"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06312176",
+   "registry": "https://clinicaltrials.gov/study/NCT06312176"
+  },
+  {
+   "id": "NCT07816289",
+   "kind": "status",
+   "title": "Phase 3 Study of Intravitreal OLN324 in Adults With Neovascular (Wet) Age-related Macular Degeneration (nAMD) (OLN324-CP-05)",
+   "sponsor": "Ollin Biosciences, Inc.",
+   "phase": "P3",
+   "pcd": "2028-12-15",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07816289",
+   "registry": "https://clinicaltrials.gov/study/NCT07816289"
+  },
+  {
+   "id": "NCT07959289",
+   "kind": "changed",
+   "title": "Phase 3 Trial to Evaluate the Efficacy and Safety of D211 or D311 in Combination Therapy With D107",
+   "sponsor": "Chong Kun Dang Pharmaceutical",
+   "phase": "P3",
+   "pcd": "2028-01-14",
+   "what": [
+    "primary outcome text: Change from baseline in clinic MSSBP \u2192 Change from baseline in clinic MSSBP(Mean Sitting Systolic Blood Pressure)"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07959289",
+   "registry": "https://clinicaltrials.gov/study/NCT07959289"
+  },
+  {
+   "id": "NCT07911514",
+   "kind": "status",
+   "title": "A Trial to Assess the Relative Bioavailability of Different Subcutaneous Formulations of AZD9550 and AZD6234",
+   "sponsor": "AstraZeneca",
+   "phase": "P1",
+   "pcd": "2027-03-15",
+   "what": [
+    "primary completion: 2027-05-04 \u2192 2027-03-15",
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07911514",
+   "registry": "https://clinicaltrials.gov/study/NCT07911514"
+  },
+  {
+   "id": "NCT04729907",
+   "kind": "changed",
+   "title": "A Study to Learn About the Long-Term Safety of Higher Doses of Nusinersen (BIIB058) Given as Injections to Participants With Spinal Muscular Atrophy (SMA) Who T",
+   "sponsor": "Biogen",
+   "phase": "P3",
+   "pcd": "2026-07-26",
+   "what": [
+    "primary completion: 2026-07-30 \u2192 2026-07-26"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT04729907",
+   "registry": "https://clinicaltrials.gov/study/NCT04729907"
+  },
+  {
+   "id": "NCT07231991",
+   "kind": "slipped",
+   "title": "A Study to Learn How the Body Processes the Study Medicine Called Vepdegestrant in People With Loss of Liver Function",
+   "sponsor": "Pfizer",
+   "phase": "P1",
+   "pcd": "2027-09-12",
+   "what": [
+    "primary completion: 2026-12-04 \u2192 2027-09-12"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07231991",
+   "registry": "https://clinicaltrials.gov/study/NCT07231991"
+  },
+  {
+   "id": "NCT07919197",
+   "kind": "status",
+   "title": "A Study to Investigate the Safety and Immunogenicity of mRNA-1469 in African Participants 1 to 65 Years of Age",
+   "sponsor": "ModernaTX, Inc.",
+   "phase": "P1",
+   "pcd": "2028-02-01",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07919197",
+   "registry": "https://clinicaltrials.gov/study/NCT07919197"
+  },
+  {
+   "id": "NCT03441113",
+   "kind": "slipped",
+   "title": "Extended Access of Momelotinib in Adults With Myelofibrosis",
+   "sponsor": "GlaxoSmithKline",
+   "phase": "P2",
+   "pcd": "2027-01-25",
+   "what": [
+    "primary completion: 2026-12-11 \u2192 2027-01-25"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT03441113",
+   "registry": "https://clinicaltrials.gov/study/NCT03441113"
+  },
+  {
+   "id": "NCT07298330",
+   "kind": "firmed",
+   "title": "A Trial Evaluating Brelovitug vs Delayed Treatment for the Treatment of Chronic Hepatitis Delta Infection (AZURE-4)",
+   "sponsor": "Mirum Pharmaceuticals, Inc.",
+   "phase": "P3",
+   "pcd": "2026-09-14",
+   "what": [
+    "primary completion: 2026-08 \u2192 2026-09-14",
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07298330",
+   "registry": "https://clinicaltrials.gov/study/NCT07298330"
+  },
+  {
+   "id": "NCT06144840",
+   "kind": "changed",
+   "title": "INcreased Sun Exposure Without Pain In Research Participants With EPP or XLP",
+   "sponsor": "Tanabe Pharma America, Inc.",
+   "phase": "P3",
+   "pcd": "2026-04-14",
+   "what": [
+    "primary outcome text: Change from baseline in average daily sunlight exposure time (minutes) to first prodromal symptom (burning, tingling, itching, or stinging) associated with sunl \u2192 Change From Baseline in Average Daily Sunlight Exposure Time (Minutes) to First Prodromal Symptom (Burning, Tingling, Itching, or Stinging) Associated With Sunl"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06144840",
+   "registry": "https://clinicaltrials.gov/study/NCT06144840"
+  },
+  {
+   "id": "NCT06022861",
+   "kind": "status",
+   "title": "A Study to Compare the Efficacy and Safety of LY01015 and Opdivo\u00ae Combined Respectively With Chemotherapy in Advanced or Metastatic Esophageal Squamous Cell Car",
+   "sponsor": "Shandong Boan Biotechnology Co., Ltd",
+   "phase": "P3",
+   "pcd": "2026-05-17",
+   "what": [
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06022861",
+   "registry": "https://clinicaltrials.gov/study/NCT06022861"
+  },
+  {
+   "id": "NCT07658339",
+   "kind": "status",
+   "title": "A Phase 3 Clinical Trial to Evaluate the Safety and Efficacy of HSK39004 Inhalation Suspension in Patients With COPD",
+   "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2027-06-11",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07658339",
+   "registry": "https://clinicaltrials.gov/study/NCT07658339"
+  },
+  {
+   "id": "NCT07816315",
+   "kind": "status",
+   "title": "Phase 3 Study of Intravitreal OLN324 in Adults With Neovascular (Wet) Age-related Macular Degeneration (nAMD) (OLN324-CP-04)",
+   "sponsor": "Ollin Biosciences, Inc.",
+   "phase": "P3",
+   "pcd": "2028-12-15",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07816315",
+   "registry": "https://clinicaltrials.gov/study/NCT07816315"
+  },
+  {
+   "id": "NCT07709910",
+   "kind": "status",
+   "title": "A Trial of Ribupatide Injection in Participants With Obesity and Knee Osteoarthritis",
+   "sponsor": "Fujian Shengdi Pharmaceutical Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2028-11",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING",
+    "primary outcome text: Change from baseline in WOMAC (Western Ontario and McMaster Universities Osteoarthritis Index) pain score after 68 weeks of treatment \u2192 Change from baseline in Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) pain score after 68 weeks of treatment"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07709910",
+   "registry": "https://clinicaltrials.gov/study/NCT07709910"
+  },
+  {
+   "id": "NCT07108114",
+   "kind": "status",
+   "title": "SLV-324 Treatment of Metastatic Solid Tumors",
+   "sponsor": "Solve Therapeutics",
+   "phase": "P1",
+   "pcd": "2027-05",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07108114",
+   "registry": "https://clinicaltrials.gov/study/NCT07108114"
+  },
+  {
+   "id": "NCT05693909",
+   "kind": "status",
+   "title": "A Trial Testing SP-420 in Subjects With Transfusion-dependent \u03b2-thalassemia or Low-risk Myelodysplastic Syndromes",
+   "sponsor": "Pharmacosmos A/S",
+   "phase": "P2",
+   "pcd": "2027-10",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT05693909",
+   "registry": "https://clinicaltrials.gov/study/NCT05693909"
+  },
+  {
+   "id": "NCT06806293",
+   "kind": "status",
+   "title": "Study of Oral Atogepant to Assess Adverse Events and Change in Disease Activity in Adult Participants With Menstrual Migraine",
+   "sponsor": "AbbVie",
+   "phase": "P3",
+   "pcd": "2026-06-29",
+   "what": [
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06806293",
+   "registry": "https://clinicaltrials.gov/study/NCT06806293"
+  },
+  {
+   "id": "NCT07987057",
+   "kind": "new",
+   "title": "A First-in-Human, Multicenter, Open-Label Clinical Trial Evaluating BTL-101 for the Treatment of Relapsed/Refractory Multiple Myeloma.",
+   "sponsor": "Biotle Biotechnology (Hangzhou) Co., Ltd.",
+   "phase": "P1/P2",
+   "pcd": "2028-12-31",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07987057",
+   "registry": "https://clinicaltrials.gov/study/NCT07987057"
+  },
+  {
+   "id": "NCT07986667",
+   "kind": "new",
+   "title": "A Phase I/II Clinical Trial to Evaluate the Safety, Tolerability, Pharmacokinetic/Pharmacodynamic Characteristics, and Efficacy of SCT810",
+   "sponsor": "Sinocelltech Ltd.",
+   "phase": "P1",
+   "pcd": "2028-12-30",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07986667",
+   "registry": "https://clinicaltrials.gov/study/NCT07986667"
+  },
+  {
+   "id": "NCT05107674",
+   "kind": "slipped",
+   "title": "A Study of NX-1607 in Adults With Advanced Malignancies",
+   "sponsor": "Nurix Therapeutics, Inc.",
+   "phase": "P1",
+   "pcd": "2028-09",
+   "what": [
+    "primary completion: 2026-08-31 \u2192 2028-09",
+    "enrollment: 345 \u2192 620"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT05107674",
+   "registry": "https://clinicaltrials.gov/study/NCT05107674"
+  },
+  {
+   "id": "NCT07985497",
+   "kind": "new",
+   "title": "Gecacitinib in the Treatment of Participants With Myelofibrosis Who Have Platelet Counts of 50\u00d710^9/L to 100\u00d710^9/L",
+   "sponsor": "Suzhou Zelgen Biopharmaceuticals Co.,Ltd",
+   "phase": "P2",
+   "pcd": "2027-07",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07985497",
+   "registry": "https://clinicaltrials.gov/study/NCT07985497"
+  },
+  {
+   "id": "NCT07986160",
+   "kind": "new",
+   "title": "hUC-MSCs Injection for Ischemic Stroke: A Phase II Trial",
+   "sponsor": "Shenzhen Wingor Biotechnology Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2027-12-28",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07986160",
+   "registry": "https://clinicaltrials.gov/study/NCT07986160"
+  },
+  {
+   "id": "NCT07484893",
+   "kind": "firmed",
+   "title": "A Study to Evaluate the Safety, PK, and Immunogenicity of Recombinant Human Hyaluronidase in Healthy Subjects",
+   "sponsor": "Shanghai Henlius Biotech",
+   "phase": "P1",
+   "pcd": "2026-07-13",
+   "what": [
+    "primary completion: 2026-08-25 \u2192 2026-07-13",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: NOT_YET_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07484893",
+   "registry": "https://clinicaltrials.gov/study/NCT07484893"
+  },
+  {
+   "id": "NCT04143724",
+   "kind": "changed",
+   "title": "Study of Safety & PK of Luspatercept (ACE-536) in Pediatric Participants With Beta (\u03b2)-Thalassemia",
+   "sponsor": "Celgene",
+   "phase": "P2",
+   "pcd": "2027-12-30",
+   "what": [
+    "primary completion: 2028-01-31 \u2192 2027-12-30"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT04143724",
+   "registry": "https://clinicaltrials.gov/study/NCT04143724"
+  },
+  {
+   "id": "NCT06745284",
+   "kind": "status",
+   "title": "A Study to Test Whether Survodutide Improves How the Body Uses Energy and Breaks Down Fat in People With Obesity",
+   "sponsor": "Boehringer Ingelheim",
+   "phase": "P1",
+   "pcd": "2026-11-01",
+   "what": [
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06745284",
+   "registry": "https://clinicaltrials.gov/study/NCT06745284"
+  },
+  {
+   "id": "NCT07986901",
+   "kind": "new",
+   "title": "Maridebart Cafraglutide Versus Placebo in Participants With Type 2 Diabetes, Inadequately Controlled With Basal Insulin",
+   "sponsor": "Amgen",
+   "phase": "P3",
+   "pcd": "2028-08-15",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07986901",
+   "registry": "https://clinicaltrials.gov/study/NCT07986901"
+  },
+  {
+   "id": "NCT07446101",
+   "kind": "firmed",
+   "title": "A Study of Mirikizumab Solution (LY3074828) in Healthy Participants",
+   "sponsor": "Eli Lilly and Company",
+   "phase": "P1",
+   "pcd": "2026-07-30",
+   "what": [
+    "primary completion: 2027-02 \u2192 2026-07-30",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED",
+    "enrollment: 450 \u2192 230"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07446101",
+   "registry": "https://clinicaltrials.gov/study/NCT07446101"
+  },
+  {
+   "id": "NCT07986108",
+   "kind": "new",
+   "title": "Rinzimetostat Hepatic Impairment Study",
+   "sponsor": "ORIC Pharmaceuticals",
+   "phase": "P1",
+   "pcd": "2027-05",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07986108",
+   "registry": "https://clinicaltrials.gov/study/NCT07986108"
+  },
+  {
+   "id": "NCT07986888",
+   "kind": "new",
+   "title": "Placebo-Controlled Trial Comparing the Efficacy and Safety of Three Doses of Maridebart Cafraglutide in Participants With Type 2 Diabetes, Inadequately Controll",
+   "sponsor": "Amgen",
+   "phase": "P3",
+   "pcd": "2028-08-13",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07986888",
+   "registry": "https://clinicaltrials.gov/study/NCT07986888"
+  },
+  {
+   "id": "NCT07464314",
+   "kind": "slipped",
+   "title": "A Study on the Safety and Immune Response of Investigational mRNA Seasonal Flu/COVID-19 Combination Vaccine in Adults",
+   "sponsor": "GlaxoSmithKline",
+   "phase": "P1/P2",
+   "pcd": "2027-01-18",
+   "what": [
+    "primary completion: 2026-12-03 \u2192 2027-01-18",
+    "enrollment: 225 \u2192 1075",
+    "primary outcome text: Number of Participants with an Increase in Toxicity Grade of Laboratory Value Abnormalities Following Administration of the Study Intervention \u2192 Phase 1: Number of Participants with an Increase in Toxicity Grade of Laboratory Value Abnormalities Following Administration of the Study Intervention"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07464314",
+   "registry": "https://clinicaltrials.gov/study/NCT07464314"
+  },
+  {
+   "id": "NCT07923383",
+   "kind": "status",
+   "title": "An Open-label, DDI Study to Investigate the Effects of Duvakitug on the PK of Selected Cytochrome P450 Substrates",
+   "sponsor": "Sanofi",
+   "phase": "P1",
+   "pcd": "2028-08-08",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07923383",
+   "registry": "https://clinicaltrials.gov/study/NCT07923383"
+  },
+  {
+   "id": "NCT07852208",
+   "kind": "slipped",
+   "title": "A Study of Intranasal LMN-1001 in Healthy Adults",
+   "sponsor": "Lumen Bioscience, Inc.",
+   "phase": "P1",
+   "pcd": "2027-08-30",
+   "what": [
+    "primary completion: 2027-06-06 \u2192 2027-08-30",
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07852208",
+   "registry": "https://clinicaltrials.gov/study/NCT07852208"
+  },
+  {
+   "id": "NCT04803058",
+   "kind": "changed",
+   "title": "A Study of TCD601 in the Induction of Tolerance in Renal Transplantation (PERSPECTIVE)",
+   "sponsor": "ITB-Med LLC",
+   "phase": "P2",
+   "pcd": "2026-02-17",
+   "what": [
+    "primary outcome text: The safety, tolerability and activity of a Siplizumab-based conditioning regimen to induce renal allograft tolerance \u2192 The Proportion of Patients Off Immunosuppression With Good Safety and Tolerability"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT04803058",
+   "registry": "https://clinicaltrials.gov/study/NCT04803058"
+  },
+  {
+   "id": "NCT07985562",
+   "kind": "new",
+   "title": "The Immunoprotective Mechanism of HIV Therapeutic DNA Vaccine (ICVAX)",
+   "sponsor": "Yicura Holding (HK) Limited",
+   "phase": "P2",
+   "pcd": "2028-12",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07985562",
+   "registry": "https://clinicaltrials.gov/study/NCT07985562"
+  },
+  {
+   "id": "NCT07984886",
+   "kind": "new",
+   "title": "Efficacy and Safety-Tolerability of EP102 in Treatment of Migraine",
+   "sponsor": "Epalex Corporation",
+   "phase": "P2",
+   "pcd": "2027-04-09",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07984886",
+   "registry": "https://clinicaltrials.gov/study/NCT07984886"
+  },
+  {
+   "id": "NCT07112872",
+   "kind": "changed",
+   "title": "A Study to Compare Different Doses of Tifeglipron (RO7795081) With Placebo or Semaglutide in People With Type 2 Diabetes",
+   "sponsor": "Hoffmann-La Roche",
+   "phase": "P2",
+   "pcd": "2028-01-21",
+   "what": [
+    "primary completion: 2028-02-05 \u2192 2028-01-21"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07112872",
+   "registry": "https://clinicaltrials.gov/study/NCT07112872"
+  },
+  {
+   "id": "NCT07373067",
+   "kind": "status",
+   "title": "Repeat Intracerebroventricular Injections of RB-ADSC in Subjects Previously Treated in RBI Protocol RB-ADSC-02",
+   "sponsor": "Regeneration Biomedical, Inc.",
+   "phase": "P1",
+   "pcd": "2028-09",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 ENROLLING_BY_INVITATION"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07373067",
+   "registry": "https://clinicaltrials.gov/study/NCT07373067"
+  },
+  {
+   "id": "NCT06907290",
+   "kind": "new",
+   "title": "A Trial Evaluating BJT-778 vs Delayed Treatment for the Treatment of Chronic Hepatitis Delta Infection",
+   "sponsor": "Mirum Pharmaceuticals, Inc.",
+   "phase": "P2/P3",
+   "pcd": "2026-08-18",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06907290",
+   "registry": "https://clinicaltrials.gov/study/NCT06907290"
+  },
+  {
+   "id": "NCT07926321",
+   "kind": "status",
+   "title": "A Study to Test Whether BI 3810477 Helps People With Idiopathic Pulmonary Fibrosis When Taken With or Without Standard Treatment",
+   "sponsor": "Boehringer Ingelheim",
+   "phase": "P2",
+   "pcd": "2028-01-27",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07926321",
+   "registry": "https://clinicaltrials.gov/study/NCT07926321"
+  },
+  {
+   "id": "NCT07842016",
+   "kind": "status",
+   "title": "Phase 3 Study of Intravitreal OLN324 in Adults With Diabetic Macular Edema (DME) (OLN324-CP-03)",
+   "sponsor": "Ollin Biosciences, Inc.",
+   "phase": "P3",
+   "pcd": "2028-12-15",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07842016",
+   "registry": "https://clinicaltrials.gov/study/NCT07842016"
+  },
+  {
+   "id": "NCT07431853",
+   "kind": "firmed",
+   "title": "A Study to Learn About mRNA Vaccines Against Influenza in Adults",
+   "sponsor": "Pfizer",
+   "phase": "P2",
+   "pcd": "2026-10-27",
+   "what": [
+    "primary completion: 2027-06-22 \u2192 2026-10-27",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED",
+    "enrollment: 770 \u2192 776"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07431853",
+   "registry": "https://clinicaltrials.gov/study/NCT07431853"
+  },
+  {
+   "id": "NCT07985237",
+   "kind": "new",
+   "title": "A Study of LY5775377 in Adult Participants With Advanced Solid Tumors",
+   "sponsor": "Eli Lilly and Company",
+   "phase": "P1",
+   "pcd": "2028-09",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07985237",
+   "registry": "https://clinicaltrials.gov/study/NCT07985237"
+  },
+  {
+   "id": "NCT06090539",
+   "kind": "changed",
+   "title": "A Study to Assess BMS-986458 Alone and in Combination With Anti-lymphoma Agents in Participants With Non-Hodgkin Lymphomas",
+   "sponsor": "Bristol-Myers Squibb",
+   "phase": "P1/P2",
+   "pcd": "2027-10-28",
+   "what": [
+    "enrollment: 460 \u2192 580"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT06090539",
+   "registry": "https://clinicaltrials.gov/study/NCT06090539"
+  },
+  {
+   "id": "NCT07986849",
+   "kind": "new",
+   "title": "Phase 1 Study to Evaluate the Immunogenicity and Safety of GMAI-02 in Healthy Adult Males",
+   "sponsor": "GENEMATRIX Inc.",
+   "phase": "P1",
+   "pcd": "2028-02-21",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-10",
+   "url": "https://saros.gcarosso.bio/#t=NCT07986849",
+   "registry": "https://clinicaltrials.gov/study/NCT07986849"
+  },
+  {
+   "id": "NCT07982910",
+   "kind": "new",
+   "title": "A Study of HC029 for Injection in Patients With Advanced Solid Tumors",
+   "sponsor": "HC Biopharma Inc.",
+   "phase": "P1/P2",
+   "pcd": "2028-05-30",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07982910",
+   "registry": "https://clinicaltrials.gov/study/NCT07982910"
+  },
+  {
+   "id": "NCT07983430",
+   "kind": "new",
+   "title": "A Study of SP-101 Injection in Participants With MDSI (Major Depression With Suicidal Thoughts or Behavior)",
+   "sponsor": "Synphatec (Shanghai) Biopharmaceutical Technology Co., Ltd.",
+   "phase": "P1/P2",
+   "pcd": "2027-10",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07983430",
+   "registry": "https://clinicaltrials.gov/study/NCT07983430"
+  },
+  {
+   "id": "NCT07857473",
+   "kind": "status",
+   "title": "A Study to Investigate the Safety and Efficacy of TE-8105 in Overweight or Obesity Participants",
+   "sponsor": "Immunwork, Inc.",
+   "phase": "P2",
+   "pcd": "2028-02",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07857473",
+   "registry": "https://clinicaltrials.gov/study/NCT07857473"
+  },
+  {
+   "id": "NCT06164730",
+   "kind": "slipped",
+   "title": "A Study of VERVE-102 in Patients With Familial Hypercholesterolemia or Premature Coronary Artery Disease",
+   "sponsor": "Verve Therapeutics, Inc., a wholly owned subsidiary of Eli Lilly and Company",
+   "phase": "P1",
+   "pcd": "2028-09",
+   "what": [
+    "primary completion: 2026-10 \u2192 2028-09"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06164730",
+   "registry": "https://clinicaltrials.gov/study/NCT06164730"
+  },
+  {
+   "id": "NCT06659341",
+   "kind": "slipped",
+   "title": "A Phase I Study of BAY3498264 Given Together With Sotorasib in Participants Who Have Advanced Solid Cancers With Specific Genetic Changes Called KRASG12C Mutati",
+   "sponsor": "Bayer",
+   "phase": "P1",
+   "pcd": "2028-01-26",
+   "what": [
+    "primary completion: 2027-11-30 \u2192 2028-01-26"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06659341",
+   "registry": "https://clinicaltrials.gov/study/NCT06659341"
+  },
+  {
+   "id": "NCT04973163",
+   "kind": "slipped",
+   "title": "A Study to Test Different Doses of BI 1823911 Alone and Combined With Other Medicines in People With Different Types of Advanced Cancer With KRAS Mutation",
+   "sponsor": "Boehringer Ingelheim",
+   "phase": "P1",
+   "pcd": "2027-11-30",
+   "what": [
+    "primary completion: 2026-11-29 \u2192 2027-11-30"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT04973163",
+   "registry": "https://clinicaltrials.gov/study/NCT04973163"
+  },
+  {
+   "id": "NCT07685808",
+   "kind": "status",
+   "title": "Study of Olatorepatide in Adult Participants Living With Overweight or Obesity Without Diabetes",
+   "sponsor": "Regeneron Pharmaceuticals",
+   "phase": "P2",
+   "pcd": "2027-12-22",
+   "what": [
+    "primary completion: 2028-01-21 \u2192 2027-12-22",
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 360 \u2192 369"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07685808",
+   "registry": "https://clinicaltrials.gov/study/NCT07685808"
+  },
+  {
+   "id": "NCT07911982",
+   "kind": "status",
+   "title": "Safety, Tolerability and Pharmacokinetics of ICP-B161 in Healthy Adults Volunteers",
+   "sponsor": "Beijing InnoCare Pharma Tech Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2028-03",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07911982",
+   "registry": "https://clinicaltrials.gov/study/NCT07911982"
+  },
+  {
+   "id": "NCT07174063",
+   "kind": "firmed",
+   "title": "A Phase I Study of JSB462 (Luxdegalutamide) in Japanese Patients With Metastatic Prostate Cancer",
+   "sponsor": "Novartis Pharmaceuticals",
+   "phase": "P1",
+   "pcd": "2026-11-25",
+   "what": [
+    "primary completion: 2027-01-29 \u2192 2026-11-25",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07174063",
+   "registry": "https://clinicaltrials.gov/study/NCT07174063"
+  },
+  {
+   "id": "NCT07798375",
+   "kind": "status",
+   "title": "A Study to Evaluate the Efficacy and Safety of VIS-101 in Participants With Neovascular Age-Related Macular Degeneration",
+   "sponsor": "Everest Medicines (China) Co.,Ltd.",
+   "phase": "P2",
+   "pcd": "2028-07",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07798375",
+   "registry": "https://clinicaltrials.gov/study/NCT07798375"
+  },
+  {
+   "id": "NCT07983053",
+   "kind": "new",
+   "title": "Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of SG12 in Healthy Adult Participants and HBeAg-Negative Patients With Chronic Hepatitis B",
+   "sponsor": "SicaGene BioScience Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2027-01-12",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07983053",
+   "registry": "https://clinicaltrials.gov/study/NCT07983053"
+  },
+  {
+   "id": "NCT07023627",
+   "kind": "status",
+   "title": "A Study of INCB123667 in Participants With Platinum-Resistant Ovarian Cancer With Cyclin E1 Overexpression",
+   "sponsor": "Incyte Corporation",
+   "phase": "P2",
+   "pcd": "2027-04-27",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 160 \u2192 168"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07023627",
+   "registry": "https://clinicaltrials.gov/study/NCT07023627"
+  },
+  {
+   "id": "NCT07540988",
+   "kind": "changed",
+   "title": "FIBRONEER-ACT: A Study to Test Whether Nerandomilast Helps People With Fibrosing Interstitial Lung Disease at Risk for Disease Progression",
+   "sponsor": "Boehringer Ingelheim",
+   "phase": "P3",
+   "pcd": "2028-12-18",
+   "what": [
+    "primary completion: 2028-12-05 \u2192 2028-12-18"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07540988",
+   "registry": "https://clinicaltrials.gov/study/NCT07540988"
+  },
+  {
+   "id": "NCT05871970",
+   "kind": "firmed",
+   "title": "Safety and Efficacy Study of Intracystic TARA-002 for the Treatment of Lymphatic Malformations in Participants 6 Months to Less Than 18 Years of Age",
+   "sponsor": "Protara Therapeutics",
+   "phase": "P2",
+   "pcd": "2027-04",
+   "what": [
+    "primary completion: 2026-12 \u2192 2027-04",
+    "primary outcome text: Proportion of participants with clinical success after one treatment cycle of TARA-002 \u2192 Proportion of participants with clinical success of the target cyst after one treatment cycle of TARA-002"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT05871970",
+   "registry": "https://clinicaltrials.gov/study/NCT05871970"
+  },
+  {
+   "id": "NCT07983664",
+   "kind": "new",
+   "title": "A Study to Learn How Different Amounts of the Study Medicine Called PF-08653028 Are Tolerated and Act in the Body in Healthy Adults",
+   "sponsor": "Pfizer",
+   "phase": "P1",
+   "pcd": "2027-05-28",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07983664",
+   "registry": "https://clinicaltrials.gov/study/NCT07983664"
+  },
+  {
+   "id": "NCT07981987",
+   "kind": "new",
+   "title": "A Study to Test Whether BI 3034701 Helps Control Blood Sugar in Adults With Type 2 Diabetes",
+   "sponsor": "Boehringer Ingelheim",
+   "phase": "P2",
+   "pcd": "2028-01-14",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07981987",
+   "registry": "https://clinicaltrials.gov/study/NCT07981987"
+  },
+  {
+   "id": "NCT06481592",
+   "kind": "changed",
+   "title": "A Study of Lifileucel (Tumor-infiltrating Lymphocytes) in Adults With Advanced Endometrial Cancer.",
+   "sponsor": "Iovance Biotherapeutics, Inc.",
+   "phase": "P2",
+   "pcd": "2028-05",
+   "what": [
+    "enrollment: 60 \u2192 20"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06481592",
+   "registry": "https://clinicaltrials.gov/study/NCT06481592"
+  },
+  {
+   "id": "NCT07919405",
+   "kind": "status",
+   "title": "A Research Study to Investigate How Well the Medicine CagriSema Lowers High Blood Pressure in People Living With High Blood Pressure and Obesity",
+   "sponsor": "Novo Nordisk A/S",
+   "phase": "P3",
+   "pcd": "2028-06-01",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07919405",
+   "registry": "https://clinicaltrials.gov/study/NCT07919405"
+  },
+  {
+   "id": "NCT06273553",
+   "kind": "slipped",
+   "title": "A Study in Subjects With Human Papillomavirus 16 or 18 Associated Cervical Intraepithelial Neoplasia Grade 2 or 3",
+   "sponsor": "RinuaGene Biotechnology Co., Ltd.",
+   "phase": "P1/P2",
+   "pcd": "2027-05",
+   "what": [
+    "primary completion: 2026-10 \u2192 2027-05",
+    "status: NOT_YET_RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 39 \u2192 117"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06273553",
+   "registry": "https://clinicaltrials.gov/study/NCT06273553"
+  },
+  {
+   "id": "NCT07984015",
+   "kind": "new",
+   "title": "A Clinical Trial of TQB2922 Injection (Subcutaneous Injection) Combined With Platinum-Containing Chemotherapy Versus Platinum-Containing Chemotherapy for Advanc",
+   "sponsor": "Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2028-05",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07984015",
+   "registry": "https://clinicaltrials.gov/study/NCT07984015"
+  },
+  {
+   "id": "NCT07982247",
+   "kind": "new",
+   "title": "A Phase III Clinical Study of Subcutaneous vs Intravenous HS-20117 Combined With Aumolertinib as First-line Treatment in Participants With EGFR-Sensitive Mutati",
+   "sponsor": "Hansoh BioMedical R&D Company",
+   "phase": "P3",
+   "pcd": "2027-12-31",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07982247",
+   "registry": "https://clinicaltrials.gov/study/NCT07982247"
+  },
+  {
+   "id": "NCT07984548",
+   "kind": "new",
+   "title": "Phase 1 Study of JLP-2302 : PK and Safety According to the Route of Administration in Healthy Adult Volunteers",
+   "sponsor": "Onconic Therapeutics Inc.",
+   "phase": "P1",
+   "pcd": "2026-08-28",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07984548",
+   "registry": "https://clinicaltrials.gov/study/NCT07984548"
+  },
+  {
+   "id": "NCT04856982",
+   "kind": "slipped",
+   "title": "Study to Learn If Tofersen (BIIB067) Can Delay ALS Symptoms and About Its Safety in Adults With a SOD1 Gene Mutation Who Have Not Yet Developed ALS Symptoms",
+   "sponsor": "Biogen",
+   "phase": "P3",
+   "pcd": "2028-05-25",
+   "what": [
+    "primary completion: 2027-08-07 \u2192 2028-05-25"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT04856982",
+   "registry": "https://clinicaltrials.gov/study/NCT04856982"
+  },
+  {
+   "id": "NCT05909397",
+   "kind": "slipped",
+   "title": "Vepdegestrant (ARV-471/PF-07850327) + Palbociclib vs Letrozole + Palbociclib in ER(+)/HER2(-) Advanced Breast Cancer",
+   "sponsor": "Pfizer",
+   "phase": "P3",
+   "pcd": "2027-06-30",
+   "what": [
+    "primary completion: 2026-12-30 \u2192 2027-06-30"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT05909397",
+   "registry": "https://clinicaltrials.gov/study/NCT05909397"
+  },
+  {
+   "id": "NCT07905105",
+   "kind": "changed",
+   "title": "A Study of CYT-1010 in Healthy Volunteers and Participants With Acute Pain After Third Molar Extraction",
+   "sponsor": "Cytogel Pharma, LLC",
+   "phase": "P1/P2",
+   "pcd": "2027-08",
+   "what": [
+    "primary completion: 2027-10 \u2192 2027-08"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07905105",
+   "registry": "https://clinicaltrials.gov/study/NCT07905105"
+  },
+  {
+   "id": "NCT07678463",
+   "kind": "slipped",
+   "title": "A Single and Multiple Ascending Dose Escalation and Food Effect Study of QX-4533 in Healthy Participants",
+   "sponsor": "QuantX Biosciences US Inc.",
+   "phase": "P1",
+   "pcd": "2027-02-27",
+   "what": [
+    "primary completion: 2026-12-25 \u2192 2027-02-27",
+    "enrollment: 90 \u2192 98"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07678463",
+   "registry": "https://clinicaltrials.gov/study/NCT07678463"
+  },
+  {
+   "id": "NCT07781293",
+   "kind": "status",
+   "title": "Study of Lurasidone as Adjunctive Treatment in Patients With Major Depressive Disorder With Inadequate Response to Antidepressant Monotherapy",
+   "sponsor": "Bukwang Pharmaceutical",
+   "phase": "P3",
+   "pcd": "2027-10",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07781293",
+   "registry": "https://clinicaltrials.gov/study/NCT07781293"
+  },
+  {
+   "id": "NCT07446816",
+   "kind": "slipped",
+   "title": "A Clinical Study Evaluating the Preliminary Anti-tumor Efficacy and Safety of Hemay181",
+   "sponsor": "Ganzhou Hemay Pharmaceutical Co., Ltd",
+   "phase": "P1",
+   "pcd": "2027-08",
+   "what": [
+    "primary completion: 2026-08 \u2192 2027-08"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07446816",
+   "registry": "https://clinicaltrials.gov/study/NCT07446816"
+  },
+  {
+   "id": "NCT07944885",
+   "kind": "status",
+   "title": "First-in-human Study of SAR448632 in Healthy Adult Participants",
+   "sponsor": "Sanofi",
+   "phase": "P1",
+   "pcd": "2027-08-15",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07944885",
+   "registry": "https://clinicaltrials.gov/study/NCT07944885"
+  },
+  {
+   "id": "NCT07983612",
+   "kind": "new",
+   "title": "XTL6001 for Overweight or Obese Chinese Adults: A Randomized Phase 2 Study",
+   "sponsor": "Shanghai Xitaili Biomedicine Technology co., Ltd.",
+   "phase": "P2",
+   "pcd": "2028-01-23",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07983612",
+   "registry": "https://clinicaltrials.gov/study/NCT07983612"
+  },
+  {
+   "id": "NCT07026968",
+   "kind": "firmed",
+   "title": "A Study of Prusogliptin Tablets Combined With Dapagliflozin Tablets and Metformin Hydrochloride Extended Release Tablets in Type 2 Diabetes",
+   "sponsor": "CSPC Ouyi Pharmaceutical Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2026-09-14",
+   "what": [
+    "primary completion: 2026-10-30 \u2192 2026-09-14",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED",
+    "enrollment: 815 \u2192 826"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07026968",
+   "registry": "https://clinicaltrials.gov/study/NCT07026968"
+  },
+  {
+   "id": "NCT06667960",
+   "kind": "slipped",
+   "title": "Study of JK06 in Patients With Unresectable Locally Advanced or Metastatic Cancer",
+   "sponsor": "Salubris Biotherapeutics Inc",
+   "phase": "P1/P2",
+   "pcd": "2028-09-01",
+   "what": [
+    "primary completion: 2028-04-01 \u2192 2028-09-01",
+    "enrollment: 255 \u2192 707"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06667960",
+   "registry": "https://clinicaltrials.gov/study/NCT06667960"
+  },
+  {
+   "id": "NCT07982234",
+   "kind": "new",
+   "title": "Clostridium Butyricum Drops for Acute Diarrhea in Children",
+   "sponsor": "Hangzhou Grand Biologic Pharmaceutical, Inc.",
+   "phase": "P2",
+   "pcd": "2027-07",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07982234",
+   "registry": "https://clinicaltrials.gov/study/NCT07982234"
+  },
+  {
+   "id": "NCT07400107",
+   "kind": "changed",
+   "title": "AMAZE 8: A Research Study Investigating How Well the Medicine NNC0487-0111 Compared to Semaglutide Helps People With Excess Body Weight and Type 2 Diabetes Lose",
+   "sponsor": "Novo Nordisk A/S",
+   "phase": "P3",
+   "pcd": "2028-12-14",
+   "what": [
+    "primary completion: 2028-12-19 \u2192 2028-12-14"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07400107",
+   "registry": "https://clinicaltrials.gov/study/NCT07400107"
+  },
+  {
+   "id": "NCT07850453",
+   "kind": "slipped",
+   "title": "Vortosiran for VTE Prevention",
+   "sponsor": "Ribocure Pharmaceuticals AB",
+   "phase": "P2",
+   "pcd": "2027-09",
+   "what": [
+    "primary completion: 2027-07 \u2192 2027-09"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07850453",
+   "registry": "https://clinicaltrials.gov/study/NCT07850453"
+  },
+  {
+   "id": "NCT07548840",
+   "kind": "firmed",
+   "title": "A Clinical Study of TS-172 in Hyperphosphatemia Patients on Hemodialysis",
+   "sponsor": "Taisho Pharmaceutical Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2026-11-17",
+   "what": [
+    "primary completion: 2026-11-30 \u2192 2026-11-17",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07548840",
+   "registry": "https://clinicaltrials.gov/study/NCT07548840"
+  },
+  {
+   "id": "NCT06708299",
+   "kind": "slipped",
+   "title": "CardiolRx in Recurrent Pericarditis (MAVERIC Phase-3)",
+   "sponsor": "Cardiol Therapeutics Inc.",
+   "phase": "P3",
+   "pcd": "2027-06-30",
+   "what": [
+    "primary completion: 2026-09-21 \u2192 2027-06-30"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06708299",
+   "registry": "https://clinicaltrials.gov/study/NCT06708299"
+  },
+  {
+   "id": "NCT07668414",
+   "kind": "status",
+   "title": "A Research Study Investigating How Well the Medicine Zenagamtide Helps People With Excess Body Weight Lose Weight Compared to Semaglutide",
+   "sponsor": "Novo Nordisk A/S",
+   "phase": "P3",
+   "pcd": "2028-10-10",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 650 \u2192 629"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07668414",
+   "registry": "https://clinicaltrials.gov/study/NCT07668414"
+  },
+  {
+   "id": "NCT07785193",
+   "kind": "status",
+   "title": "A Study of Subcutaneous FL115 Monotherapy in Participants With Advanced Solid Tumors",
+   "sponsor": "Suzhou Forlong Biotechnology Co., Ltd",
+   "phase": "P1",
+   "pcd": "2027-09",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07785193",
+   "registry": "https://clinicaltrials.gov/study/NCT07785193"
+  },
+  {
+   "id": "NCT07652723",
+   "kind": "slipped",
+   "title": "A Study to Learn About How Safe BAY3389934 is and How it Affects Blood Clotting When Given Alone or With Aspirin in Healthy Participants",
+   "sponsor": "Bayer",
+   "phase": "P1",
+   "pcd": "2027-04-02",
+   "what": [
+    "primary completion: 2027-03-10 \u2192 2027-04-02"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07652723",
+   "registry": "https://clinicaltrials.gov/study/NCT07652723"
+  },
+  {
+   "id": "NCT07699120",
+   "kind": "slipped",
+   "title": "Evaluation of BRC-002 Safety, Tolerability, Pharmacokinetics, and Food Effects in Healthy Participants",
+   "sponsor": "Biopharmaceutical Research Company",
+   "phase": "P1",
+   "pcd": "2026-12",
+   "what": [
+    "primary completion: 2026-10 \u2192 2026-12"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07699120",
+   "registry": "https://clinicaltrials.gov/study/NCT07699120"
+  },
+  {
+   "id": "NCT06040099",
+   "kind": "changed",
+   "title": "A US Study to Evaluate Transarterial Radioembolization (TARE) in Combination With Durvalumab and Bevacizumab Therapy in People With Unresectable Hepatocellular ",
+   "sponsor": "AstraZeneca",
+   "phase": "P2",
+   "pcd": "2026-06-30",
+   "what": [
+    "enrollment: 58 \u2192 59"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06040099",
+   "registry": "https://clinicaltrials.gov/study/NCT06040099"
+  },
+  {
+   "id": "NCT06847867",
+   "kind": "changed",
+   "title": "A Study of Momelotinib in Participants With Low-risk Myelodysplastic Syndrome",
+   "sponsor": "GlaxoSmithKline",
+   "phase": "P2",
+   "pcd": "2027-04-05",
+   "what": [
+    "primary completion: 2027-07-14 \u2192 2027-04-05"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06847867",
+   "registry": "https://clinicaltrials.gov/study/NCT06847867"
+  },
+  {
+   "id": "NCT07529951",
+   "kind": "changed",
+   "title": "Study of ZE74-0282 in Patients With JAK2 V617F- or Calreticulin-Mutated Hematologic Disorders",
+   "sponsor": "Eilean Therapeutics",
+   "phase": "P1",
+   "pcd": "2028-09-30",
+   "what": [
+    "enrollment: 60 \u2192 50"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07529951",
+   "registry": "https://clinicaltrials.gov/study/NCT07529951"
+  },
+  {
+   "id": "NCT07314242",
+   "kind": "status",
+   "title": "A Study to Investigate the Biomarkers of Hemay005 in Adult Participants With Moderate to Severe COPD",
+   "sponsor": "Ganzhou Hemay Pharmaceutical Co., Ltd",
+   "phase": "P2",
+   "pcd": "2027-12-31",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07314242",
+   "registry": "https://clinicaltrials.gov/study/NCT07314242"
+  },
+  {
+   "id": "NCT05372354",
+   "kind": "slipped",
+   "title": "A Study to Evaluate Safety, Drug Levels and Effectiveness of CC-92480 (BMS-986348) in Combination With Other Treatments in Participants With Relapsed or Refract",
+   "sponsor": "Bristol-Myers Squibb",
+   "phase": "P1/P2",
+   "pcd": "2027-06-14",
+   "what": [
+    "primary completion: 2026-10-12 \u2192 2027-06-14",
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 260 \u2192 76"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT05372354",
+   "registry": "https://clinicaltrials.gov/study/NCT05372354"
+  },
+  {
+   "id": "NCT06915246",
+   "kind": "slipped",
+   "title": "A Study of Carmustine With and Without Ethanol in Subjects With Lymphoma",
+   "sponsor": "VIVUS LLC",
+   "phase": "P2",
+   "pcd": "2027-10-30",
+   "what": [
+    "primary completion: 2027-03-31 \u2192 2027-10-30"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06915246",
+   "registry": "https://clinicaltrials.gov/study/NCT06915246"
+  },
+  {
+   "id": "NCT06742190",
+   "kind": "firmed",
+   "title": "A Study to Assess the Efficacy and Safety of Empasiprubart Versus IVIg in Adults With Multifocal Motor Neuropathy",
+   "sponsor": "argenx",
+   "phase": "P3",
+   "pcd": "2026-10-22",
+   "what": [
+    "primary completion: 2026-09 \u2192 2026-10-22",
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06742190",
+   "registry": "https://clinicaltrials.gov/study/NCT06742190"
+  },
+  {
+   "id": "NCT07740512",
+   "kind": "status",
+   "title": "Safety, Tolerability, Pharmacokinetics, and Preliminary Efficacy of PLX-200 in Pediatric Patients (Master Protocol)",
+   "sponsor": "Polaryx Therapeutics, Inc.",
+   "phase": "P2",
+   "pcd": "2028-12-31",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07740512",
+   "registry": "https://clinicaltrials.gov/study/NCT07740512"
+  },
+  {
+   "id": "NCT06567782",
+   "kind": "slipped",
+   "title": "A Study of Neoadjuvant Dostarlimab Plus Capecitabine Plus Oxaliplatin (CAPEOX) Vs CAPEOX With Previously Untreated T4N0 or Stage III Mismatch Repair Proficient ",
+   "sponsor": "GlaxoSmithKline",
+   "phase": "P2",
+   "pcd": "2027-03-16",
+   "what": [
+    "primary completion: 2026-11-23 \u2192 2027-03-16",
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 120 \u2192 131"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06567782",
+   "registry": "https://clinicaltrials.gov/study/NCT06567782"
+  },
+  {
+   "id": "NCT07982403",
+   "kind": "new",
+   "title": "Sequential Fibrinolysis With mproUK Preceded by Low-Dose tPA Before Facilitated PCI Versus Primary PCI in STEMI",
+   "sponsor": "TSI, LLC",
+   "phase": "P2",
+   "pcd": "2028-09",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07982403",
+   "registry": "https://clinicaltrials.gov/study/NCT07982403"
+  },
+  {
+   "id": "NCT07982273",
+   "kind": "new",
+   "title": "A Phase \u2162 Study of XY03-EA Tablets in Acute Ischemic Stroke",
+   "sponsor": "Shijiazhuang Yiling Pharmaceutical Co. Ltd",
+   "phase": "P3",
+   "pcd": "2026-05-23",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07982273",
+   "registry": "https://clinicaltrials.gov/study/NCT07982273"
+  },
+  {
+   "id": "NCT07445295",
+   "kind": "status",
+   "title": "Chiauranib Plus PD-1 Inhibitor, Albumin-paclitaxel and Gemcitabine in Patients With Metastatic Pancreatic Ductal Adenocarcinoma",
+   "sponsor": "Chipscreen Biosciences, Ltd.",
+   "phase": "P3",
+   "pcd": "2028-06-30",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07445295",
+   "registry": "https://clinicaltrials.gov/study/NCT07445295"
+  },
+  {
+   "id": "NCT06745297",
+   "kind": "slipped",
+   "title": "A Study in Healthy Men to Test How Well Different Doses of BI 3776528 Are Tolerated",
+   "sponsor": "Boehringer Ingelheim",
+   "phase": "P1",
+   "pcd": "2027-05-05",
+   "what": [
+    "primary completion: 2027-02-03 \u2192 2027-05-05"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06745297",
+   "registry": "https://clinicaltrials.gov/study/NCT06745297"
+  },
+  {
+   "id": "NCT07981090",
+   "kind": "new",
+   "title": "A Phase II Clinical Study to Evaluate XS411 in the Treatment of Parkinson's Disease",
+   "sponsor": "XellSmart Therapeutics (Shanghai) Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2028-12",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07981090",
+   "registry": "https://clinicaltrials.gov/study/NCT07981090"
+  },
+  {
+   "id": "NCT07983885",
+   "kind": "new",
+   "title": "A Study of BL-M08D1 in Patients With Locally Advanced or Metastatic Urological Tumors and Other Solid Tumors",
+   "sponsor": "Sichuan Baili Pharmaceutical Co., Ltd.",
+   "phase": "P1/P2",
+   "pcd": "2028-12",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07983885",
+   "registry": "https://clinicaltrials.gov/study/NCT07983885"
+  },
+  {
+   "id": "NCT07110571",
+   "kind": "slipped",
+   "title": "A Trial of Adebrelimab Plus (SHR-A1811/SHR-A1904 With Chemotherapy) or SHR-8068 as Treatment for Gastric/GEJ Cancer",
+   "sponsor": "Suzhou Suncadia Biopharmaceuticals Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2027-08",
+   "what": [
+    "primary completion: 2026-08 \u2192 2027-08"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07110571",
+   "registry": "https://clinicaltrials.gov/study/NCT07110571"
+  },
+  {
+   "id": "NCT07854249",
+   "kind": "status",
+   "title": "A Study to Evaluate the Pharmacokinetics and Safety of INCB161734 in Participants With Impaired Renal Function and Participants on Hemodialysis",
+   "sponsor": "Incyte Corporation",
+   "phase": "P1",
+   "pcd": "2027-03-30",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT07854249",
+   "registry": "https://clinicaltrials.gov/study/NCT07854249"
+  },
+  {
+   "id": "NCT06625593",
+   "kind": "status",
+   "title": "A First-in-Human (FIH) Study of BG-C137, an Anti-Fibroblast Growth Factor Receptor 2b (FGFR2b) Antibody Drug Conjugate, in Participants With Advanced Solid Tumo",
+   "sponsor": "BeOne Medicines",
+   "phase": "P1",
+   "pcd": "2026-12-31",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 168 \u2192 86"
+   ],
+   "date": "2026-12-09",
+   "url": "https://saros.gcarosso.bio/#t=NCT06625593",
+   "registry": "https://clinicaltrials.gov/study/NCT06625593"
+  },
+  {
+   "id": "NCT07005713",
+   "kind": "firmed",
+   "title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Multiple-Ascending Doses of Tacabrutideg (BGB-16673) in Adults With Chro",
+   "sponsor": "BeOne Medicines",
+   "phase": "P1",
+   "pcd": "2026-11-23",
+   "what": [
+    "primary completion: 2026-11-30 \u2192 2026-11-23",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07005713",
+   "registry": "https://clinicaltrials.gov/study/NCT07005713"
+  },
+  {
+   "id": "NCT06979323",
+   "kind": "slipped",
+   "title": "Depemokimab Asthma Imaging and Bronchoscopy Sub-Study",
+   "sponsor": "GlaxoSmithKline",
+   "phase": "P3",
+   "pcd": "2028-02-11",
+   "what": [
+    "primary completion: 2028-01-05 \u2192 2028-02-11",
+    "enrollment: 150 \u2192 113"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06979323",
+   "registry": "https://clinicaltrials.gov/study/NCT06979323"
+  },
+  {
+   "id": "NCT06041802",
+   "kind": "firmed",
+   "title": "A Study of Pembrolizumab (+) Berahyaluronidase Alfa (MK-3475A) (Pembrolizumab Formulated With Berahyaluronidase Alfa (MK-5180)) in Japanese Participants With Re",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "phase": "P2",
+   "pcd": "2026-07-16",
+   "what": [
+    "primary completion: 2028-03-31 \u2192 2026-07-16",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "enrollment: 19 \u2192 20"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06041802",
+   "registry": "https://clinicaltrials.gov/study/NCT06041802"
+  },
+  {
+   "id": "NCT07854509",
+   "kind": "status",
+   "title": "A Phase II Study of SKB264 + SKB118 in Nsq-NSCLC After EGFR-TKI Failure",
+   "sponsor": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2027-12-30",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07854509",
+   "registry": "https://clinicaltrials.gov/study/NCT07854509"
+  },
+  {
+   "id": "NCT07884864",
+   "kind": "status",
+   "title": "A Clinical Study of AHB-121 in Healthy Participants and Chronic Hepatitis B (CHB) Participants",
+   "sponsor": "Ausper Biopharma Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2027-04-30",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07884864",
+   "registry": "https://clinicaltrials.gov/study/NCT07884864"
+  },
+  {
+   "id": "NCT07980960",
+   "kind": "new",
+   "title": "A Study to Assess Skin Irritation and Sensitization of a Nicotine TTS 7 mg/24-Hour Compared With Habitrol\u00ae (Nicotine Transdermal Patch) in Healthy Adults.",
+   "sponsor": "Dr. Reddy's Laboratories Limited, India",
+   "phase": "P1",
+   "pcd": "2026-12-12",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07980960",
+   "registry": "https://clinicaltrials.gov/study/NCT07980960"
+  },
+  {
+   "id": "NCT07868926",
+   "kind": "status",
+   "title": "Absorption, Distribution, Metabolism, and Excretion of 14C-VX-407 After a Single Oral Dose",
+   "sponsor": "Vertex Pharmaceuticals Incorporated",
+   "phase": "P1",
+   "pcd": "2026-12-15",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07868926",
+   "registry": "https://clinicaltrials.gov/study/NCT07868926"
+  },
+  {
+   "id": "NCT07673458",
+   "kind": "firmed",
+   "title": "An Early-stage Clinical Trial to Evaluate the Safety, Absorption, and Disposition of YR001 Ointment Following Topical Application on the Skin of Healthy Chinese",
+   "sponsor": "Hangzhou Yirui Pharmaceutical Technology Co., Ltd",
+   "phase": "P1",
+   "pcd": "2026-08-08",
+   "what": [
+    "primary completion: 2026-09-18 \u2192 2026-08-08",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07673458",
+   "registry": "https://clinicaltrials.gov/study/NCT07673458"
+  },
+  {
+   "id": "NCT07979920",
+   "kind": "new",
+   "title": "A Study to Investigate Switching From Tirzepatide to Brenipatide in Adults With Obesity or Overweight",
+   "sponsor": "Eli Lilly and Company",
+   "phase": "P2",
+   "pcd": "2028-05",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07979920",
+   "registry": "https://clinicaltrials.gov/study/NCT07979920"
+  },
+  {
+   "id": "NCT06917742",
+   "kind": "changed",
+   "title": "A Study of Intravenous ABBV-619 (CPTX2309) in Healthy Participants and Participants With Moderate to Severe Rheumatoid Arthritis (RA) or Systemic Lupus Erythema",
+   "sponsor": "Capstan Therapeutics",
+   "phase": "P1",
+   "pcd": "2027-11",
+   "what": [
+    "enrollment: 64 \u2192 73"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06917742",
+   "registry": "https://clinicaltrials.gov/study/NCT06917742"
+  },
+  {
+   "id": "NCT07007793",
+   "kind": "changed",
+   "title": "Parent Study: A Study to Assess Efficacy and Safety of Baxdrostat in Participants With Primary Aldosteronism Sub-study: A Follow-up Substudy After Completion of",
+   "sponsor": "AstraZeneca",
+   "phase": "P3",
+   "pcd": "2027-07-27",
+   "what": [
+    "enrollment: 212 \u2192 246"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07007793",
+   "registry": "https://clinicaltrials.gov/study/NCT07007793"
+  },
+  {
+   "id": "NCT07374224",
+   "kind": "firmed",
+   "title": "A Study Evaluating the Effects of Itraconazole or Rifampin on the Pharmacokinetic Characteristics of Rocbrutinib Tablet",
+   "sponsor": "Guangzhou Lupeng Pharmaceutical Company LTD.",
+   "phase": "P1",
+   "pcd": "2026-06-24",
+   "what": [
+    "primary completion: 2026-06-30 \u2192 2026-06-24",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07374224",
+   "registry": "https://clinicaltrials.gov/study/NCT07374224"
+  },
+  {
+   "id": "NCT07979985",
+   "kind": "new",
+   "title": "A Phase I Clinical Trial to Evaluate the Effect of HS-10522 Tablets on the Pharmacokinetics of Metformin Hydrochloride Tablets in Healthy Trial Participants",
+   "sponsor": "Jiangsu Hansoh Pharmaceutical Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2027-03-05",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07979985",
+   "registry": "https://clinicaltrials.gov/study/NCT07979985"
+  },
+  {
+   "id": "NCT06109181",
+   "kind": "firmed",
+   "title": "Gene Therapy for ACM Due to a PKP2 Pathogenic Variant",
+   "sponsor": "Lexeo Therapeutics",
+   "phase": "P1/P2",
+   "pcd": "2026-10-19",
+   "what": [
+    "primary completion: 2026-12 \u2192 2026-10-19",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06109181",
+   "registry": "https://clinicaltrials.gov/study/NCT06109181"
+  },
+  {
+   "id": "NCT07981038",
+   "kind": "new",
+   "title": "Long-term Safety and Efficacy of Olokizumab in Patients With Polymyalgia Rheumatica Who Completed a 16-Week Main Study",
+   "sponsor": "R-Pharm",
+   "phase": "P3",
+   "pcd": "2027-11-01",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07981038",
+   "registry": "https://clinicaltrials.gov/study/NCT07981038"
+  },
+  {
+   "id": "NCT07981597",
+   "kind": "new",
+   "title": "A Study to Test How Well BI 3776528 is Tolerated in Adults With Schizophrenia",
+   "sponsor": "Boehringer Ingelheim",
+   "phase": "P1",
+   "pcd": "2028-06-21",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07981597",
+   "registry": "https://clinicaltrials.gov/study/NCT07981597"
+  },
+  {
+   "id": "NCT06004661",
+   "kind": "firmed",
+   "title": "Study of Lutetium (177Lu) Vipivotide Tetraxetan in mCRPC Participants With Moderately and Severely Impaired and With Normal Renal Function",
+   "sponsor": "Novartis Pharmaceuticals",
+   "phase": "P2",
+   "pcd": "2026-11-03",
+   "what": [
+    "primary completion: 2026-11-06 \u2192 2026-11-03",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06004661",
+   "registry": "https://clinicaltrials.gov/study/NCT06004661"
+  },
+  {
+   "id": "NCT06450639",
+   "kind": "firmed",
+   "title": "A Study to Assess the Efficacy and Safety of Satralizumab in Duchenne Muscular Dystrophy (DMD)",
+   "sponsor": "Hoffmann-La Roche",
+   "phase": "P2",
+   "pcd": "2026-11-18",
+   "what": [
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06450639",
+   "registry": "https://clinicaltrials.gov/study/NCT06450639"
+  },
+  {
+   "id": "NCT06997627",
+   "kind": "firmed",
+   "title": "A Phase I/II Study to Evaluate the Safety and Immunogenicity of GC3111B in Healthy Adults",
+   "sponsor": "GC Biopharma Corp",
+   "phase": "P1/P2",
+   "pcd": "2026-06-12",
+   "what": [
+    "primary completion: 2026-05 \u2192 2026-06-12",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06997627",
+   "registry": "https://clinicaltrials.gov/study/NCT06997627"
+  },
+  {
+   "id": "NCT05693142",
+   "kind": "firmed",
+   "title": "AFFINITY DUCHENNE: RGX-202 Gene Therapy in Participants With Duchenne Muscular Dystrophy (DMD)",
+   "sponsor": "REGENXBIO Inc.",
+   "phase": "P2/P3",
+   "pcd": "2026-09-21",
+   "what": [
+    "primary completion: 2026-09 \u2192 2026-09-21",
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT05693142",
+   "registry": "https://clinicaltrials.gov/study/NCT05693142"
+  },
+  {
+   "id": "NCT07976306",
+   "kind": "status",
+   "title": "Pharmacokinetics of a Modified-Release Oral Minoxidil Capsule (MINX) Versus Immediate-Release Minoxidil in Men With Hair Loss",
+   "sponsor": "Anagen LLC",
+   "phase": "P1",
+   "pcd": "2027-03",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07976306",
+   "registry": "https://clinicaltrials.gov/study/NCT07976306"
+  },
+  {
+   "id": "NCT07299084",
+   "kind": "firmed",
+   "title": "A Study to Evaluate the Effect of Fasting Duration and Tirzepatide Withholding on the Amount of Food and Fluid in the Stomach in Participants With Type 2 Diabet",
+   "sponsor": "Eli Lilly and Company",
+   "phase": "P1",
+   "pcd": "2026-11-23",
+   "what": [
+    "primary completion: 2026-11 \u2192 2026-11-23",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07299084",
+   "registry": "https://clinicaltrials.gov/study/NCT07299084"
+  },
+  {
+   "id": "NCT07929805",
+   "kind": "status",
+   "title": "ACT201 Injection in Participants With Chronic Hepatitis B on Nucleos(t)Ide Analog Therapy - Phase Ib",
+   "sponsor": "Xiamen Amoytop Biotech Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2027-02",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07929805",
+   "registry": "https://clinicaltrials.gov/study/NCT07929805"
+  },
+  {
+   "id": "NCT07190196",
+   "kind": "changed",
+   "title": "A 52-week Study of Rilzabrutinib Efficacy and Safety Compared to Placebo in Adults Diagnosed With IgG4-related Disease",
+   "sponsor": "Sanofi",
+   "phase": "P3",
+   "pcd": "2028-06-28",
+   "what": [
+    "enrollment: 124 \u2192 170"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07190196",
+   "registry": "https://clinicaltrials.gov/study/NCT07190196"
+  },
+  {
+   "id": "NCT07357610",
+   "kind": "firmed",
+   "title": "An Open-Label Drug Interaction Clinical Study to Evaluate Itraconazole, Rifampin, Midazolam and SIM0270 in Chinese Healthy Adult Participants",
+   "sponsor": "Jiangsu Simcere Pharmaceutical Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2026-06-01",
+   "what": [
+    "primary completion: 2026-10-30 \u2192 2026-06-01",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED",
+    "enrollment: 60 \u2192 51"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07357610",
+   "registry": "https://clinicaltrials.gov/study/NCT07357610"
+  },
+  {
+   "id": "NCT06315322",
+   "kind": "new",
+   "title": "A Study to Test the Long-term Safety and Tolerability of Brivaracetam in Study Participants With Childhood Absence Epilepsy or Juvenile Absence Epilepsy",
+   "sponsor": "UCB Biopharma SRL",
+   "phase": "P3",
+   "pcd": "2027-04-30",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06315322",
+   "registry": "https://clinicaltrials.gov/study/NCT06315322"
+  },
+  {
+   "id": "NCT07980375",
+   "kind": "new",
+   "title": "A Research Study to Evaluate the Safety of a New Medicine NNC1741-0001 When Given to Healthy Participants and Participants With Type 2 Diabetes",
+   "sponsor": "Novo Nordisk A/S",
+   "phase": "P1",
+   "pcd": "2028-10-02",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07980375",
+   "registry": "https://clinicaltrials.gov/study/NCT07980375"
+  },
+  {
+   "id": "NCT06931028",
+   "kind": "status",
+   "title": "A Study of IBI362 in Chinese Subjects With Obstructive Sleep Apnea and BMI\u226528 kg/m2",
+   "sponsor": "Innovent Biologics (Suzhou) Co. Ltd.",
+   "phase": "P3",
+   "pcd": "2027-05-07",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 260 \u2192 270"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06931028",
+   "registry": "https://clinicaltrials.gov/study/NCT06931028"
+  },
+  {
+   "id": "NCT07941609",
+   "kind": "status",
+   "title": "A Study to Investigate the Efficacy and Safety of Dato-DXd-based Combinations in Participants With TROP2 NMR+ NSCLC",
+   "sponsor": "AstraZeneca",
+   "phase": "P2",
+   "pcd": "2028-12-16",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07941609",
+   "registry": "https://clinicaltrials.gov/study/NCT07941609"
+  },
+  {
+   "id": "NCT03104517",
+   "kind": "status",
+   "title": "Autologous Muscle Derived Cells Compared to Placebo for Urinary Sphincter Repair in Post-surgical Female Stress Incontinence",
+   "sponsor": "Cook MyoSite",
+   "phase": "P3",
+   "pcd": "2026-06-11",
+   "what": [
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED",
+    "enrollment: 96 \u2192 114"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT03104517",
+   "registry": "https://clinicaltrials.gov/study/NCT03104517"
+  },
+  {
+   "id": "NCT06974851",
+   "kind": "status",
+   "title": "A Phase III Study Evaluating the Efficacy and Safety of HRS9531 Injection in Subjects With Obstructive Sleep Apnea (OSA) and Obesity",
+   "sponsor": "Fujian Shengdi Pharmaceutical Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2026-12",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING",
+    "enrollment: 140 \u2192 147"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06974851",
+   "registry": "https://clinicaltrials.gov/study/NCT06974851"
+  },
+  {
+   "id": "NCT07658482",
+   "kind": "status",
+   "title": "A Phase 1 Study to Evaluate Pharmacokinetics, Safety and Tolerability of ZL-1503 in Healthy Volunteers",
+   "sponsor": "Zai Lab (Shanghai) Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2027-02-06",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07658482",
+   "registry": "https://clinicaltrials.gov/study/NCT07658482"
+  },
+  {
+   "id": "NCT07981506",
+   "kind": "new",
+   "title": "Efficacy, Safety, and Immunogenicity of GR1802 Injection in Adolescents With Moderate-to-Severe Atopic Dermatitis",
+   "sponsor": "Genrix (Shanghai) Biopharmaceutical Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2027-09-30",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07981506",
+   "registry": "https://clinicaltrials.gov/study/NCT07981506"
+  },
+  {
+   "id": "NCT06793371",
+   "kind": "slipped",
+   "title": "AMBER-HFpEF: Assessment of CK-4021586 in a Multi-Center, Blinded Evaluation of Safety and Tolerability Results in HFpEF",
+   "sponsor": "Cytokinetics",
+   "phase": "P2",
+   "pcd": "2027-12",
+   "what": [
+    "primary completion: 2026-09 \u2192 2027-12"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06793371",
+   "registry": "https://clinicaltrials.gov/study/NCT06793371"
+  },
+  {
+   "id": "NCT07874880",
+   "kind": "status",
+   "title": "MTX-531-001 Phase 1 Study in Advanced Solid Tumors",
+   "sponsor": "MEKanistic Therapeutics, Inc.",
+   "phase": "P1",
+   "pcd": "2028-12-31",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07874880",
+   "registry": "https://clinicaltrials.gov/study/NCT07874880"
+  },
+  {
+   "id": "NCT02682511",
+   "kind": "status",
+   "title": "Oral Ifetroban to Treat Diffuse Cutaneous Systemic Sclerosis (SSc) or SSc-associated Pulmonary Arterial Hypertension",
+   "sponsor": "Cumberland Pharmaceuticals",
+   "phase": "P2",
+   "pcd": "2026-03",
+   "what": [
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT02682511",
+   "registry": "https://clinicaltrials.gov/study/NCT02682511"
+  },
+  {
+   "id": "NCT05134441",
+   "kind": "firmed",
+   "title": "Study to Evaluate the Efficacy, Safety, and Tolerability of IMU-838 in Patients With Relapsing Multiple Sclerosis",
+   "sponsor": "Immunic AG",
+   "phase": "P3",
+   "pcd": "2026-11-20",
+   "what": [
+    "primary completion: 2026-11 \u2192 2026-11-20",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "primary outcome text: To evaluate efficacy of IMU-838 versus placebo regarding time to first relapse \u2192 To demonstrate the efficacy of IMU- 838 versus placebo in adult patients with RMS in delaying the occurrences of relapses based on time to first relapse (TTFR)"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT05134441",
+   "registry": "https://clinicaltrials.gov/study/NCT05134441"
+  },
+  {
+   "id": "NCT07980986",
+   "kind": "new",
+   "title": "A Phase 2a Placebo-Controlled Trial of NLS-156",
+   "sponsor": "Next Life Sciences",
+   "phase": "P2",
+   "pcd": "2027-04",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07980986",
+   "registry": "https://clinicaltrials.gov/study/NCT07980986"
+  },
+  {
+   "id": "NCT06740799",
+   "kind": "slipped",
+   "title": "Quizartinib Pharmacokinetics in Subjects With Severe Hepatic Impairment",
+   "sponsor": "Daiichi Sankyo",
+   "phase": "P1",
+   "pcd": "2028-09-30",
+   "what": [
+    "primary completion: 2026-10-31 \u2192 2028-09-30"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06740799",
+   "registry": "https://clinicaltrials.gov/study/NCT06740799"
+  },
+  {
+   "id": "NCT06824987",
+   "kind": "changed",
+   "title": "Dose-Ranging Safety, Tolerability, and Efficacy Study of AZD2373 in Participants With APOL1-Mediated Kidney Disease",
+   "sponsor": "AstraZeneca",
+   "phase": "P2",
+   "pcd": "2027-10-01",
+   "what": [
+    "primary completion: 2027-10-04 \u2192 2027-10-01",
+    "enrollment: 63 \u2192 81"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06824987",
+   "registry": "https://clinicaltrials.gov/study/NCT06824987"
+  },
+  {
+   "id": "NCT07457229",
+   "kind": "firmed",
+   "title": "Radiprodil in Participants With Hepatic Impairment",
+   "sponsor": "GRIN Therapeutics, Inc.",
+   "phase": "P1",
+   "pcd": "2026-11-16",
+   "what": [
+    "primary completion: 2027-05 \u2192 2026-11-16",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07457229",
+   "registry": "https://clinicaltrials.gov/study/NCT07457229"
+  },
+  {
+   "id": "NCT07042126",
+   "kind": "firmed",
+   "title": "Evaluation of 611 in Chinese Adolescents With Moderate to Severe Atopic Dermatitis",
+   "sponsor": "Sunshine Guojian Pharmaceutical (Shanghai) Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2026-10-02",
+   "what": [
+    "primary completion: 2026-06-30 \u2192 2026-10-02",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07042126",
+   "registry": "https://clinicaltrials.gov/study/NCT07042126"
+  },
+  {
+   "id": "NCT07905560",
+   "kind": "status",
+   "title": "A Study of Safety of SUN-0864 and How it is Processed by and Affects the Body in Healthy Adults and Healthy Adults Who Are Overweight or Obese.",
+   "sponsor": "Superluminal Medicines, Inc.",
+   "phase": "P1",
+   "pcd": "2028-01",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07905560",
+   "registry": "https://clinicaltrials.gov/study/NCT07905560"
+  },
+  {
+   "id": "NCT06194656",
+   "kind": "slipped",
+   "title": "Clinical Trial of SIBP-03 in Patients With Head and Neck Squamous Cell Carcinoma",
+   "sponsor": "Shanghai Institute Of Biological Products",
+   "phase": "P2",
+   "pcd": "2027-08-30",
+   "what": [
+    "primary completion: 2026-07-30 \u2192 2027-08-30"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT06194656",
+   "registry": "https://clinicaltrials.gov/study/NCT06194656"
+  },
+  {
+   "id": "NCT05039840",
+   "kind": "status",
+   "title": "Efficacy and Safety of Frexalimab (SAR441344) in the Treatment of Systemic Lupus Erythematosus",
+   "sponsor": "Sanofi",
+   "phase": "P2",
+   "pcd": "2026-09-04",
+   "what": [
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT05039840",
+   "registry": "https://clinicaltrials.gov/study/NCT05039840"
+  },
+  {
+   "id": "NCT03148418",
+   "kind": "slipped",
+   "title": "A Study in Participants Previously Enrolled in a Genentech- and/or F. Hoffmann-La Roche Ltd-Sponsored Atezolizumab Study (IMbrella A)",
+   "sponsor": "Hoffmann-La Roche",
+   "phase": "P3",
+   "pcd": "2027-01-18",
+   "what": [
+    "primary completion: 2026-11-30 \u2192 2027-01-18"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT03148418",
+   "registry": "https://clinicaltrials.gov/study/NCT03148418"
+  },
+  {
+   "id": "NCT07896265",
+   "kind": "status",
+   "title": "Efficacy And Safety of Olatorepatide in Adults With Overweight or Obesity Without Diabetes",
+   "sponsor": "Regeneron Pharmaceuticals",
+   "phase": "P3",
+   "pcd": "2028-12-19",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07896265",
+   "registry": "https://clinicaltrials.gov/study/NCT07896265"
+  },
+  {
+   "id": "NCT07970157",
+   "kind": "changed",
+   "title": "A Study to Learn How BI 764198 is Taken up in the Body in Adults With and Without Liver Impairment",
+   "sponsor": "Boehringer Ingelheim",
+   "phase": "P1",
+   "pcd": "2027-07-25",
+   "what": [
+    "primary completion: 2027-07-28 \u2192 2027-07-25"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07970157",
+   "registry": "https://clinicaltrials.gov/study/NCT07970157"
+  },
+  {
+   "id": "NCT07589608",
+   "kind": "status",
+   "title": "A Study to Investigate Weight Management With Macupatide and Eloralintide, Alone or in Combination, in Adult Participants With Obesity or Overweight",
+   "sponsor": "Eli Lilly and Company",
+   "phase": "P2",
+   "pcd": "2027-09",
+   "what": [
+    "status: ACTIVE_NOT_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-08",
+   "url": "https://saros.gcarosso.bio/#t=NCT07589608",
+   "registry": "https://clinicaltrials.gov/study/NCT07589608"
+  },
+  {
+   "id": "NCT03539744",
+   "kind": "slipped",
+   "title": "A Study Designed to Evaluate the Safety and Efficacy of Venetoclax Plus Dexamethasone (VenDex) Compared With Pomalidomide Plus Dexamethasone (PomDex) in Partici",
+   "sponsor": "AbbVie",
+   "phase": "P3",
+   "pcd": "2027-06",
+   "what": [
+    "primary completion: 2026-08 \u2192 2027-06"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT03539744",
+   "registry": "https://clinicaltrials.gov/study/NCT03539744"
+  },
+  {
+   "id": "NCT07945665",
+   "kind": "status",
+   "title": "Diagnostic Performance and Safety of Ragweed Pollen and Dog Dander Skin Prick Test Solutions",
+   "sponsor": "Zhejiang Wolwo Bio-Pharmaceutical Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2027-06-01",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07945665",
+   "registry": "https://clinicaltrials.gov/study/NCT07945665"
+  },
+  {
+   "id": "NCT05927571",
+   "kind": "slipped",
+   "title": "A Study Evaluating the Safety, Pharmacokinetics, and Activity of the Combination of Cevostamab and Elranatamab in Participants With Relapsed or Refractory Multi",
+   "sponsor": "Genentech, Inc.",
+   "phase": "P1",
+   "pcd": "2027-11-30",
+   "what": [
+    "primary completion: 2027-07-31 \u2192 2027-11-30"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT05927571",
+   "registry": "https://clinicaltrials.gov/study/NCT05927571"
+  },
+  {
+   "id": "NCT07812597",
+   "kind": "status",
+   "title": "A Study Evaluating Safety and Tolerability of Switching From Semaglutide to Zovaglutide in Adults With Obesity (HORIZON-SWITCH-SZ)",
+   "sponsor": "Beijing QL Biopharmaceutical Co.,Ltd",
+   "phase": "P2",
+   "pcd": "2028-01-13",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07812597",
+   "registry": "https://clinicaltrials.gov/study/NCT07812597"
+  },
+  {
+   "id": "NCT06252220",
+   "kind": "firmed",
+   "title": "First in Human Study in Subjects With Obesity, But Otherwise Healthy",
+   "sponsor": "NeuroBo Pharmaceuticals Inc.",
+   "phase": "P1",
+   "pcd": "2026-11-16",
+   "what": [
+    "primary completion: 2026-11-09 \u2192 2026-11-16",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED",
+    "enrollment: 139 \u2192 138"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT06252220",
+   "registry": "https://clinicaltrials.gov/study/NCT06252220"
+  },
+  {
+   "id": "NCT07245992",
+   "kind": "firmed",
+   "title": "A Study of F8IL10 Intra-articular Treatment in Rheumatoid Arthritis",
+   "sponsor": "Philogen S.p.A.",
+   "phase": "P1",
+   "pcd": "2026-11-11",
+   "what": [
+    "primary completion: 2028-09-30 \u2192 2026-11-11",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 TERMINATED",
+    "enrollment: 54 \u2192 1",
+    "why stopped:  \u2192 Company strategic decision"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07245992",
+   "registry": "https://clinicaltrials.gov/study/NCT07245992"
+  },
+  {
+   "id": "NCT07762287",
+   "kind": "status",
+   "title": "Evaluation of Possible Ways the Body May Process Two Different Forms of Elinzanetant in Healthy Study Participants",
+   "sponsor": "Bayer",
+   "phase": "P1",
+   "pcd": "2027-01-22",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07762287",
+   "registry": "https://clinicaltrials.gov/study/NCT07762287"
+  },
+  {
+   "id": "NCT07098663",
+   "kind": "slipped",
+   "title": "Food Effect, Efficacy and Safety of MKP10241 in Healthy and Obese Adult Participants, With and Without Diabetes",
+   "sponsor": "Mankind Pharma Limited",
+   "phase": "P2",
+   "pcd": "2027-02-05",
+   "what": [
+    "primary completion: 2026-01-19 \u2192 2027-02-05",
+    "enrollment: 68 \u2192 92"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07098663",
+   "registry": "https://clinicaltrials.gov/study/NCT07098663"
+  },
+  {
+   "id": "NCT07140081",
+   "kind": "slipped",
+   "title": "A Research Study to Evaluate BLX-0871 in Healthy Adults",
+   "sponsor": "Biolexis Therapeutics",
+   "phase": "P1",
+   "pcd": "2027-07-30",
+   "what": [
+    "primary completion: 2026-04 \u2192 2027-07-30",
+    "status: NOT_YET_RECRUITING \u2192 ENROLLING_BY_INVITATION"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07140081",
+   "registry": "https://clinicaltrials.gov/study/NCT07140081"
+  },
+  {
+   "id": "NCT07978022",
+   "kind": "new",
+   "title": "To Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of SIM0725 in Healthy Trial Participants",
+   "sponsor": "Jiangsu Simcere Pharmaceutical Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2027-12-31",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07978022",
+   "registry": "https://clinicaltrials.gov/study/NCT07978022"
+  },
+  {
+   "id": "NCT05822752",
+   "kind": "firmed",
+   "title": "Study to Evaluate Adverse Events, and Change in Disease Activity, When Intravenously (IV) Infused With Livmoniplimab in Combination With IV Infused Budigalimab ",
+   "sponsor": "AbbVie",
+   "phase": "P2",
+   "pcd": "2026-11-12",
+   "what": [
+    "primary completion: 2026-11 \u2192 2026-11-12",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT05822752",
+   "registry": "https://clinicaltrials.gov/study/NCT05822752"
+  },
+  {
+   "id": "NCT07712484",
+   "kind": "status",
+   "title": "A Phase II Randomized Study to Evaluate Measures for Endpoint Derivation in Patients With Progressive or Refractory Disseminated Coccidioidomycosis Treated With",
+   "sponsor": "F2G Ltd",
+   "phase": "P2",
+   "pcd": "2028-06",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07712484",
+   "registry": "https://clinicaltrials.gov/study/NCT07712484"
+  },
+  {
+   "id": "NCT06953466",
+   "kind": "slipped",
+   "title": "Clinical Study of QRX003 Lotion in Subjects With Netherton Syndrome",
+   "sponsor": "Quoin Pharmaceuticals",
+   "phase": "P2/P3",
+   "pcd": "2027-06-30",
+   "what": [
+    "primary completion: 2026-12-30 \u2192 2027-06-30"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT06953466",
+   "registry": "https://clinicaltrials.gov/study/NCT06953466"
+  },
+  {
+   "id": "NCT07567872",
+   "kind": "firmed",
+   "title": "A Phase I Study to Evaluate Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of HRS-9821 Powder for Inhalation Administered as a Single Dose in Heal",
+   "sponsor": "Guangdong Hengrui Pharmaceutical Co., Ltd",
+   "phase": "P1",
+   "pcd": "2026-11-19",
+   "what": [
+    "primary completion: 2026-09 \u2192 2026-11-19",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: RECRUITING \u2192 COMPLETED",
+    "enrollment: 48 \u2192 36"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07567872",
+   "registry": "https://clinicaltrials.gov/study/NCT07567872"
+  },
+  {
+   "id": "NCT05945823",
+   "kind": "firmed",
+   "title": "Phase 2 Futibatinib in Combination With PD-1 Antibody Based Standard of Care in Solid Tumors",
+   "sponsor": "Taiho Oncology, Inc.",
+   "phase": "P2",
+   "pcd": "2026-01-28",
+   "what": [
+    "primary completion: 2026-10-01 \u2192 2026-01-28",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT05945823",
+   "registry": "https://clinicaltrials.gov/study/NCT05945823"
+  },
+  {
+   "id": "NCT04880876",
+   "kind": "new",
+   "title": "A Study Evaluating Oral Eluxadoline Administered to Pediatric Participants With Irritable Bowel Syndrome With Diarrhea (IBS-D)",
+   "sponsor": "AbbVie",
+   "phase": "P3",
+   "pcd": "2027-09",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT04880876",
+   "registry": "https://clinicaltrials.gov/study/NCT04880876"
+  },
+  {
+   "id": "NCT05677451",
+   "kind": "firmed",
+   "title": "24 Weeks Double-blind Randomized Placebo-controlled Trial to Evaluate Efficacy, PK, Safety of LOU064 in Adolescents (12 - <18) With CSU and Inadequate Response ",
+   "sponsor": "Novartis Pharmaceuticals",
+   "phase": "P3",
+   "pcd": "2026-11-03",
+   "what": [
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT05677451",
+   "registry": "https://clinicaltrials.gov/study/NCT05677451"
+  },
+  {
+   "id": "NCT06297525",
+   "kind": "slipped",
+   "title": "Study of STP938 (Dencatistat) in Advanced Solid Tumours",
+   "sponsor": "Step Pharma, SAS",
+   "phase": "P1",
+   "pcd": "2027-06",
+   "what": [
+    "primary completion: 2026-12 \u2192 2027-06"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT06297525",
+   "registry": "https://clinicaltrials.gov/study/NCT06297525"
+  },
+  {
+   "id": "NCT07978633",
+   "kind": "new",
+   "title": "A Study to Investigate the Efficacy and Safety of Zaltenibart Compared With C5 Inhibitor (Eculizumab or Ravulizumab) in Adult Participants With PNH Who Have an ",
+   "sponsor": "Novo Nordisk A/S",
+   "phase": "P3",
+   "pcd": "2028-08-11",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07978633",
+   "registry": "https://clinicaltrials.gov/study/NCT07978633"
+  },
+  {
+   "id": "NCT07840612",
+   "kind": "slipped",
+   "title": "A Study to Assess the Effects of Probenecid on the Pharmacokinetics of Mirdametinib and Its Metabolites in Healthy Participants",
+   "sponsor": "Merck Healthcare KGaA, Darmstadt, Germany, an affiliate of Merck KGaA, Darmstadt, Germany",
+   "phase": "P1",
+   "pcd": "2026-12-30",
+   "what": [
+    "primary completion: 2026-11-17 \u2192 2026-12-30",
+    "enrollment: 17 \u2192 20"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07840612",
+   "registry": "https://clinicaltrials.gov/study/NCT07840612"
+  },
+  {
+   "id": "NCT07589686",
+   "kind": "slipped",
+   "title": "A Dose-Finding Study of Petrelintide With Enicepatide (RO7795068) in Adults With Obesity or Overweight",
+   "sponsor": "Hoffmann-La Roche",
+   "phase": "P2",
+   "pcd": "2028-03-06",
+   "what": [
+    "primary completion: 2027-11-12 \u2192 2028-03-06"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07589686",
+   "registry": "https://clinicaltrials.gov/study/NCT07589686"
+  },
+  {
+   "id": "NCT04067336",
+   "kind": "firmed",
+   "title": "First in Human Study of Ziftomenib in Relapsed or Refractory Acute Myeloid Leukemia",
+   "sponsor": "Kura Oncology, Inc.",
+   "phase": "P1/P2",
+   "pcd": "2026-10-14",
+   "what": [
+    "primary completion: 2028-10-16 \u2192 2026-10-14",
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT04067336",
+   "registry": "https://clinicaltrials.gov/study/NCT04067336"
+  },
+  {
+   "id": "NCT07978165",
+   "kind": "new",
+   "title": "Efficacy and Safety of Sequential Intravesical Instillation of BH011 and Gemcitabine in Patients With BCG-Unresponsive or BCG-Relapsing High-Risk Non-Muscle Inv",
+   "sponsor": "Zhuhai Beihai Biotech Co., Ltd",
+   "phase": "P2",
+   "pcd": "2028-03-22",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07978165",
+   "registry": "https://clinicaltrials.gov/study/NCT07978165"
+  },
+  {
+   "id": "NCT07127874",
+   "kind": "slipped",
+   "title": "A Study of PHN-012 in Patients With Advanced Solid Tumors",
+   "sponsor": "Pheon Therapeutics",
+   "phase": "P1",
+   "pcd": "2027-10",
+   "what": [
+    "primary completion: 2027-09 \u2192 2027-10",
+    "enrollment: 165 \u2192 265"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07127874",
+   "registry": "https://clinicaltrials.gov/study/NCT07127874"
+  },
+  {
+   "id": "NCT07977671",
+   "kind": "new",
+   "title": "SKB264 in Combination With SKB118 for Biliary Tract Cancer",
+   "sponsor": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2027-12-31",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07977671",
+   "registry": "https://clinicaltrials.gov/study/NCT07977671"
+  },
+  {
+   "id": "NCT07727486",
+   "kind": "status",
+   "title": "A Study to Evaluate the Efficacy and Safety of ICP-488 in Participants With Primary Sj\u00f6gren's Syndrome",
+   "sponsor": "Beijing InnoCare Pharma Tech Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2028-12",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07727486",
+   "registry": "https://clinicaltrials.gov/study/NCT07727486"
+  },
+  {
+   "id": "NCT07094087",
+   "kind": "status",
+   "title": "Efficacy and Safety of 4F-PCC (4-Factor Prothrombin Complex Concentrate) in Adult Patients Undergoing Complex Cardiovascular Surgery With Cardiopulmonary Bypass",
+   "sponsor": "CSL Behring",
+   "phase": "P3",
+   "pcd": "2027-04-06",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07094087",
+   "registry": "https://clinicaltrials.gov/study/NCT07094087"
+  },
+  {
+   "id": "NCT07193927",
+   "kind": "slipped",
+   "title": "Investigation of the Efficacy of a Probiotic Mixture in Moderate Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Mechanistic Trial",
+   "sponsor": "AB Biotics, SA",
+   "phase": "P2",
+   "pcd": "2027-03-01",
+   "what": [
+    "primary completion: 2027-02-01 \u2192 2027-03-01"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07193927",
+   "registry": "https://clinicaltrials.gov/study/NCT07193927"
+  },
+  {
+   "id": "NCT07978035",
+   "kind": "new",
+   "title": "To Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of SIM0712 in Healthy Trial Participants",
+   "sponsor": "Jiangsu Simcere Pharmaceutical Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2027-06-30",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07978035",
+   "registry": "https://clinicaltrials.gov/study/NCT07978035"
+  },
+  {
+   "id": "NCT07665996",
+   "kind": "status",
+   "title": "A Phase Ib/IIa Study Assessing the Rapid Onset Characteristics of TLL-018 for Moderate-to-Severe CSU With Inadequate Response to Second-Generation H1 Antihistam",
+   "sponsor": "Hangzhou Highlightll Pharmaceutical Co., Ltd",
+   "phase": "P1/P2",
+   "pcd": "2027-12-31",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07665996",
+   "registry": "https://clinicaltrials.gov/study/NCT07665996"
+  },
+  {
+   "id": "NCT07935564",
+   "kind": "status",
+   "title": "A Study to Assess the Adverse Events and How Oral ABBV-1606 Moves Through the Body of Healthy Adult Participants.",
+   "sponsor": "AbbVie",
+   "phase": "P1",
+   "pcd": "2027-07",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07935564",
+   "registry": "https://clinicaltrials.gov/study/NCT07935564"
+  },
+  {
+   "id": "NCT07818486",
+   "kind": "status",
+   "title": "A Study of BL-M08D1 in Patients With Recurrent or Metastatic Nasopharyngeal Carcinoma and Other Solid Tumors",
+   "sponsor": "Sichuan Baili Pharmaceutical Co., Ltd.",
+   "phase": "P1/P2",
+   "pcd": "2028-12",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07818486",
+   "registry": "https://clinicaltrials.gov/study/NCT07818486"
+  },
+  {
+   "id": "NCT07738991",
+   "kind": "slipped",
+   "title": "A Study to Investigate the Pharmacokinetics, Pharmacodynamics, and Safety of NKF-PEG, and US-Neulasta in Healthy Adult Male Volunteers",
+   "sponsor": "Nanjing King-Friend Biochemical Pharmaceutical Co., Ltd.",
+   "phase": "P1",
+   "pcd": "2027-01-02",
+   "what": [
+    "primary completion: 2026-11-09 \u2192 2027-01-02"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07738991",
+   "registry": "https://clinicaltrials.gov/study/NCT07738991"
+  },
+  {
+   "id": "NCT07535775",
+   "kind": "firmed",
+   "title": "Evaluate Safety, Pharmacodynamics, Pharmacokinetics, and Immunogenicity of BCD-261 After Single Subcutaneous Injection in Healthy Chinese Volunteers",
+   "sponsor": "SPH-BIOCAD (HK) Limited",
+   "phase": "P1",
+   "pcd": "2026-11-10",
+   "what": [
+    "primary completion: 2026-10-10 \u2192 2026-11-10",
+    "date type: ESTIMATED \u2192 ACTUAL"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07535775",
+   "registry": "https://clinicaltrials.gov/study/NCT07535775"
+  },
+  {
+   "id": "NCT07977411",
+   "kind": "new",
+   "title": "A Study of Turigrobart (LY3848575) in Participants With Painful Idiopathic Polyneuropathy",
+   "sponsor": "Eli Lilly and Company",
+   "phase": "P2",
+   "pcd": "2028-04",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07977411",
+   "registry": "https://clinicaltrials.gov/study/NCT07977411"
+  },
+  {
+   "id": "NCT07978139",
+   "kind": "new",
+   "title": "A Phase 1 Study of Single Doses of JADE301 in Healthy Volunteers",
+   "sponsor": "Jade Biosciences, Inc.",
+   "phase": "P1",
+   "pcd": "2028-06",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07978139",
+   "registry": "https://clinicaltrials.gov/study/NCT07978139"
+  },
+  {
+   "id": "NCT06920693",
+   "kind": "firmed",
+   "title": "Study to Investigate the Safety, Tolerability, and Pharmacokinetics of GB-7624 in Healthy Adult Participants",
+   "sponsor": "Generate Biomedicines",
+   "phase": "P1",
+   "pcd": "2026-08-24",
+   "what": [
+    "primary completion: 2026-08-30 \u2192 2026-08-24",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT06920693",
+   "registry": "https://clinicaltrials.gov/study/NCT06920693"
+  },
+  {
+   "id": "NCT06657222",
+   "kind": "changed",
+   "title": "First in Human Study of TUB-030 in Patients With Advanced Solid Tumors",
+   "sponsor": "Gilead Sciences",
+   "phase": "P1/P2",
+   "pcd": "2028-12",
+   "what": [
+    "primary outcome text: Determination of MTD \u2192 Phase 1: Percentage of Participants Experiencing Dose-Limiting Toxicities (DLTs) at Different Dose Levels (During First Treatment Cycle of 3 Weeks)"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT06657222",
+   "registry": "https://clinicaltrials.gov/study/NCT06657222"
+  },
+  {
+   "id": "NCT06333483",
+   "kind": "slipped",
+   "title": "Obe-cel in Adolescent [Applicable in UK Only] and Adult Severe, Refractory Systemic Lupus Erythematosus",
+   "sponsor": "Autolus Limited",
+   "phase": "P1",
+   "pcd": "2028-07",
+   "what": [
+    "primary completion: 2027-09 \u2192 2028-07"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT06333483",
+   "registry": "https://clinicaltrials.gov/study/NCT06333483"
+  },
+  {
+   "id": "NCT06256432",
+   "kind": "firmed",
+   "title": "Endothelin Receptor Antagonism With Ambrisentan to Treat Hepatorenal Syndrome",
+   "sponsor": "Noorik Biopharmaceuticals AG",
+   "phase": "P2",
+   "pcd": "2026-02-18",
+   "what": [
+    "primary completion: 2026-05 \u2192 2026-02-18",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 TERMINATED",
+    "enrollment: 54 \u2192 24",
+    "why stopped:  \u2192 Study terminated early due to slow enrollment and sponsor business reasons. Termination was not related to safety or efficacy concerns."
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT06256432",
+   "registry": "https://clinicaltrials.gov/study/NCT06256432"
+  },
+  {
+   "id": "NCT07977697",
+   "kind": "new",
+   "title": "Clinical Trial of RV-VLS in Healthy Adults Aged 18-59 Years",
+   "sponsor": "Shandong Weigao Litong Biological Products CO., LTD",
+   "phase": "P1",
+   "pcd": "2027-12-02",
+   "what": [
+    "new in the registry"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07977697",
+   "registry": "https://clinicaltrials.gov/study/NCT07977697"
+  },
+  {
+   "id": "NCT07349329",
+   "kind": "status",
+   "title": "A Study to Evaluate the Efficacy and Safty of 608 in Patients With Non- Radiographic Axial Spondyloarthritis (Nr-axSpA)",
+   "sponsor": "Sunshine Guojian Pharmaceutical (Shanghai) Co., Ltd.",
+   "phase": "P3",
+   "pcd": "2028-04-19",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07349329",
+   "registry": "https://clinicaltrials.gov/study/NCT07349329"
+  },
+  {
+   "id": "NCT07348692",
+   "kind": "status",
+   "title": "Lot-to-lot Consistency Study of a 21-valent Pneumococcal Conjugate Vaccine in Healthy Infants From 2 Months of Age",
+   "sponsor": "Sanofi",
+   "phase": "P3",
+   "pcd": "2027-06-07",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07348692",
+   "registry": "https://clinicaltrials.gov/study/NCT07348692"
+  },
+  {
+   "id": "NCT07311564",
+   "kind": "slipped",
+   "title": "A Study of LAD603 in Adults With Alopecia Areata",
+   "sponsor": "Almirall, S.A.",
+   "phase": "P2",
+   "pcd": "2027-08-23",
+   "what": [
+    "primary completion: 2027-06-23 \u2192 2027-08-23",
+    "enrollment: 136 \u2192 144"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07311564",
+   "registry": "https://clinicaltrials.gov/study/NCT07311564"
+  },
+  {
+   "id": "NCT07918625",
+   "kind": "status",
+   "title": "A Study to Evaluate Efficacy and Safety of BGM1812 Injection in Overweight or Obese Participants Without Diabetes",
+   "sponsor": "BrightGene Bio-Medical Technology Co., Ltd.",
+   "phase": "P2",
+   "pcd": "2027-08-01",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07918625",
+   "registry": "https://clinicaltrials.gov/study/NCT07918625"
+  },
+  {
+   "id": "NCT06980116",
+   "kind": "status",
+   "title": "Dose Determining Study of EXS73565 in Participants With Relapsed or Refractory B-Cell Malignancies",
+   "sponsor": "Exscientia AI Ltd., a wholly owned subsidiary of Recursion Pharmaceuticals, Inc.",
+   "phase": "P1",
+   "pcd": "2028-06",
+   "what": [
+    "status: RECRUITING \u2192 ACTIVE_NOT_RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT06980116",
+   "registry": "https://clinicaltrials.gov/study/NCT06980116"
+  },
+  {
+   "id": "NCT07940647",
+   "kind": "status",
+   "title": "A Safety and Tolerability Study of HJB647 in Adult Participants With Uncontrolled Hypertension",
+   "sponsor": "Novartis Pharmaceuticals",
+   "phase": "P1",
+   "pcd": "2027-11-05",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07940647",
+   "registry": "https://clinicaltrials.gov/study/NCT07940647"
+  },
+  {
+   "id": "NCT07916961",
+   "kind": "status",
+   "title": "Study of AB-110 in Healthy and Hypertensive Participants",
+   "sponsor": "Antlia Bioscience, Inc",
+   "phase": "P1",
+   "pcd": "2027-09",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07916961",
+   "registry": "https://clinicaltrials.gov/study/NCT07916961"
+  },
+  {
+   "id": "NCT06539338",
+   "kind": "firmed",
+   "title": "A Study to Investigate Safety of INT2104 Infusions in Participants Aged 18 Years of Age and Older Who Have B-cell Cancers That Came Back After Previous Treatmen",
+   "sponsor": "Kite, A Gilead Company",
+   "phase": "P1",
+   "pcd": "2026-11-18",
+   "what": [
+    "primary completion: 2026-11 \u2192 2026-11-18",
+    "date type: ESTIMATED \u2192 ACTUAL",
+    "status: ACTIVE_NOT_RECRUITING \u2192 COMPLETED"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT06539338",
+   "registry": "https://clinicaltrials.gov/study/NCT06539338"
+  },
+  {
+   "id": "NCT07722780",
+   "kind": "status",
+   "title": "Evaluate the Efficacy and Safety of VV913 Capsules in the Treatment of PE",
+   "sponsor": "Vigonvita Life Sciences",
+   "phase": "P2",
+   "pcd": "2027-12-31",
+   "what": [
+    "status: NOT_YET_RECRUITING \u2192 RECRUITING"
+   ],
+   "date": "2026-12-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT07722780",
+   "registry": "https://clinicaltrials.gov/study/NCT07722780"
+  },
+  {
+   "id": "COGT",
+   "kind": "regulatory",
+   "title": "Cogent Biosciences, Inc. \u00b7 bezuclastinib \u00b7 2027-06-29",
+   "sponsor": "Cogent Biosciences, Inc.",
+   "what": [
+    "2026-12-30 \u2192 2027-06-29"
+   ],
+   "date": "2026-11-05",
+   "url": "https://saros.gcarosso.bio/#tab=fda",
+   "registry": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449963/cogt-20260930.htm"
+  },
+  {
+   "id": "NCT06047197",
+   "kind": "status",
+   "title": "Phase I Clinical Trial of RC19D2 Cell Injection in the Treatment of Diffuse Large B-cell Lymphoma",
+   "sponsor": "Beijing Yongtai Ruike Biotechnology Company Ltd",
+   "phase": "P1",
+   "pcd": "2026-09-05",
+   "what": [
+    "status: RECRUITING \u2192 UNKNOWN"
+   ],
+   "date": "2024-08-27",
+   "url": "https://saros.gcarosso.bio/#t=NCT06047197",
+   "registry": "https://clinicaltrials.gov/study/NCT06047197"
+  },
+  {
+   "id": "NCT06246071",
+   "kind": "status",
+   "title": "A Study of TYK-00540 in Adult Patients With Solid Tumors",
+   "sponsor": "TYK Medicines, Inc",
+   "phase": "P1",
+   "pcd": "2026-12-05",
+   "what": [
+    "status: RECRUITING \u2192 UNKNOWN"
+   ],
+   "date": "2024-02-07",
+   "url": "https://saros.gcarosso.bio/#t=NCT06246071",
+   "registry": "https://clinicaltrials.gov/study/NCT06246071"
+  }
+ ]
+}
